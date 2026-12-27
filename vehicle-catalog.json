@@ -1,11 +1,18 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-27T11:19:39Z",
+ "updatedAt": "2026-12-27T11:27:56Z",
  "sources": [
   {
    "id": "baohatinh-vios",
    "name": "Báo Hà Tĩnh, Vios vững chắc vị trí \"xe quốc dân\"",
    "url": "https://baohatinh.vn/toyota-vios-vung-chac-vi-tri-xe-quoc-dan-post276918.html",
+   "kind": "press",
+   "checkedAt": "2026-12-27"
+  },
+  {
+   "id": "bonbanh",
+   "name": "Bonbanh, tin rao xe cũ",
+   "url": "https://bonbanh.com",
    "kind": "press",
    "checkedAt": "2026-12-27"
   },
@@ -2929,7 +2936,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-toyota-vios",
-      "official-toyota-vios"
+      "official-toyota-vios",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -2944,7 +2952,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-toyota-vios",
-        "official-toyota-vios"
+        "official-toyota-vios",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -3022,6 +3031,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 355000000,
+         "maxVND": 455000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -3384,7 +3404,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-toyota-raize",
-      "official-toyota-raize"
+      "official-toyota-raize",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -3398,7 +3419,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-toyota-raize",
-        "official-toyota-raize"
+        "official-toyota-raize",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -3465,6 +3487,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2023",
+         "kind": "market",
+         "minVND": 399000000,
+         "maxVND": 445000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 13 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -3555,7 +3588,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-toyota-avanza",
-      "official-toyota-avanza-premio"
+      "official-toyota-avanza-premio",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -3569,7 +3603,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-toyota-avanza",
-        "official-toyota-avanza-premio"
+        "official-toyota-avanza-premio",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -3619,6 +3654,28 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 385000000,
+         "maxVND": 450000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 10 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2023",
+         "kind": "market",
+         "minVND": 310000000,
+         "maxVND": 439000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 14 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -3709,7 +3766,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-toyota-avanza",
-      "official-toyota-veloz-cross"
+      "official-toyota-veloz-cross",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -3723,7 +3781,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-toyota-avanza",
-        "official-toyota-veloz-cross"
+        "official-toyota-veloz-cross",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -3782,6 +3841,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2025",
+         "kind": "market",
+         "minVND": 500000000,
+         "maxVND": 538000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -3870,7 +3940,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-toyota-yaris-cross",
-      "official-toyota-yaris-cross"
+      "official-toyota-yaris-cross",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -3885,7 +3956,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-toyota-yaris-cross",
-        "official-toyota-yaris-cross"
+        "official-toyota-yaris-cross",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -3953,6 +4025,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2023",
+         "kind": "market",
+         "minVND": 530000000,
+         "maxVND": 625000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 7 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -4158,7 +4241,8 @@
       "toyota-price",
       "wikipedia-toyota-corolla-e120",
       "wikipedia-toyota-corolla-e140",
-      "wikipedia-toyota-corolla-e170"
+      "wikipedia-toyota-corolla-e170",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -4351,7 +4435,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-toyota-corolla-e140"
+        "wikipedia-toyota-corolla-e140",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -4361,7 +4446,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2010_Toyota_Corolla_CE,_Front_Left,_04-13-2021.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2008",
+         "kind": "market",
+         "minVND": 142000000,
+         "maxVND": 258000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 4 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "toyota-corolla-altis-2001",
@@ -4597,7 +4695,8 @@
       "wikipedia-toyota-camry-xv50",
       "wikipedia-toyota-camry-xv30",
       "wikipedia-toyota-camry-xv40",
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -4729,11 +4828,25 @@
         "hybrid"
        ],
        "sourceIds": [
-        "wikipedia-toyota-camry-xv70"
+        "wikipedia-toyota-camry-xv70",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2024,
-       "note": "Năm kết thúc lấy theo năm bản kế tiếp ra mắt."
+       "note": "Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
+       "prices": [
+        {
+         "label": "Xe cũ đời 2023",
+         "kind": "market",
+         "minVND": 898000000,
+         "maxVND": 1090000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 15 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "toyota-camry-2019",
@@ -4744,7 +4857,8 @@
         "ice"
        ],
        "sourceIds": [
-        "wikipedia-toyota-camry-xv70"
+        "wikipedia-toyota-camry-xv70",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2021,
@@ -4756,7 +4870,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Camry_(ASV70R)_Ascent_sedan_(2018-08-27)_01.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2020",
+         "kind": "market",
+         "minVND": 660000000,
+         "maxVND": 838000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "toyota-camry-2012",
@@ -4789,7 +4916,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-toyota-camry-xv40"
+        "wikipedia-toyota-camry-xv40",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -4798,7 +4926,20 @@
         "license": "Public domain",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2006-2009_Toyota_Camry_(ACV40R)_Altise_sedan_05.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2009",
+         "kind": "market",
+         "minVND": 229000000,
+         "maxVND": 390000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 11 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "toyota-camry-2001",
@@ -4843,7 +4984,8 @@
      "bodyType": "mpv",
      "sourceIds": [
       "wikipedia-toyota-innova",
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -4972,7 +5114,8 @@
         "ice"
        ],
        "sourceIds": [
-        "wikipedia-toyota-innova"
+        "wikipedia-toyota-innova",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -4982,7 +5125,42 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Toyota_Innova_(first_generation)_(front),_Kajang.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2015",
+         "kind": "market",
+         "minVND": 155000000,
+         "maxVND": 280000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2014",
+         "kind": "market",
+         "minVND": 192000000,
+         "maxVND": 355000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2006",
+         "kind": "market",
+         "minVND": 92000000,
+         "maxVND": 150000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "nicknames": [
@@ -5017,7 +5195,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-toyota-innova",
-      "official-toyota-innova-cross"
+      "official-toyota-innova-cross",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -5032,7 +5211,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-toyota-innova",
-        "official-toyota-innova-cross"
+        "official-toyota-innova-cross",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -5092,6 +5272,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 680000000,
+         "maxVND": 850000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -5180,7 +5371,8 @@
      "sourceIds": [
       "wikipedia-toyota-fortuner",
       "official-toyota-fortuner",
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -5194,7 +5386,8 @@
        "sourceIds": [
         "wikipedia-toyota-fortuner",
         "official-toyota-fortuner",
-        "vnexpress-vcar"
+        "vnexpress-vcar",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -5284,6 +5477,17 @@
          "sourceIds": [
           "vnexpress-vcar"
          ]
+        },
+        {
+         "label": "Xe cũ đời 2021",
+         "kind": "market",
+         "minVND": 775000000,
+         "maxVND": 880000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
         }
        ],
        "specs": [
@@ -5370,7 +5574,8 @@
         "ice"
        ],
        "sourceIds": [
-        "wikipedia-toyota-fortuner"
+        "wikipedia-toyota-fortuner",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2017,
@@ -5382,7 +5587,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_(first_generation)_(front),_Serdang.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2010",
+         "kind": "market",
+         "minVND": 248000000,
+         "maxVND": 333000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 19 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
@@ -5412,7 +5630,8 @@
      "sourceIds": [
       "wikipedia-toyota-land-cruiser-prado",
       "official-toyota-land-cruiser-prado",
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -5548,7 +5767,8 @@
        ],
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
        "sourceIds": [
-        "wikipedia-toyota-land-cruiser-prado"
+        "wikipedia-toyota-land-cruiser-prado",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2024,
@@ -5559,7 +5779,20 @@
         "license": "Public domain",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2009-2011_Toyota_Land_Cruiser_Prado_(KDJ150R)_VX_5-door_wagon_(2011-10-25)_01.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2017",
+         "kind": "market",
+         "minVND": 1219000000,
+         "maxVND": 1690000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 8 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "toyota-land-cruiser-prado-2002",
@@ -5608,7 +5841,8 @@
      "sourceIds": [
       "official-toyota-land-cruiser",
       "wikipedia-toyota-land-cruiser",
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -5622,7 +5856,8 @@
        "sourceIds": [
         "official-toyota-land-cruiser",
         "wikipedia-toyota-land-cruiser",
-        "vnexpress-vcar"
+        "vnexpress-vcar",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -5664,6 +5899,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2026",
+         "kind": "market",
+         "minVND": 5840000000,
+         "maxVND": 5850000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 3 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -5925,7 +6171,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-toyota-hilux",
-      "official-toyota-hilux"
+      "official-toyota-hilux",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -6096,7 +6343,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-toyota-hilux"
+        "wikipedia-toyota-hilux",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -6106,7 +6354,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2005_Toyota_Hilux_Vigo_D-4D_3.0_Front.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2014",
+         "kind": "market",
+         "minVND": 300000000,
+         "maxVND": 395000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 3 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
@@ -6133,7 +6394,8 @@
      "sourceIds": [
       "wikipedia-toyota-alphard",
       "official-toyota-alphard",
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -6147,7 +6409,8 @@
        "sourceIds": [
         "wikipedia-toyota-alphard",
         "official-toyota-alphard",
-        "vnexpress-vcar"
+        "vnexpress-vcar",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -6197,6 +6460,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2026",
+         "kind": "market",
+         "minVND": 4300000000,
+         "maxVND": 4435000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 4 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -6276,7 +6550,8 @@
        ],
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
        "sourceIds": [
-        "wikipedia-toyota-alphard"
+        "wikipedia-toyota-alphard",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2023,
@@ -6288,7 +6563,31 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2016_Toyota_Alphard_2.5_G_van_(AGH30R;_12-22-2018),_South_Tangerang.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2020",
+         "kind": "market",
+         "minVND": 2580000000,
+         "maxVND": 2800000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 6 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2019",
+         "kind": "market",
+         "minVND": 2299000000,
+         "maxVND": 2499000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 5 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "toyota-alphard-2008",
@@ -6342,7 +6641,8 @@
      "bodyType": "suv",
      "sourceIds": [
       "vnexpress-vcar",
-      "wikipedia-toyota-rush"
+      "wikipedia-toyota-rush",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -6433,7 +6733,20 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Rush_1.5_S.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2021",
+       "kind": "market",
+       "minVND": 410000000,
+       "maxVND": 455000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 10 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     }
    ],
    "foundedYear": 1937,
@@ -7436,7 +7749,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-vinfast-vf-7",
-      "vinfast-shop"
+      "vinfast-shop",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -7449,7 +7763,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-vinfast-vf-7",
-        "vinfast-shop"
+        "vinfast-shop",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -7527,6 +7842,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 525000000,
+         "maxVND": 795000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 9 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -7622,7 +7948,8 @@
      "sourceIds": [
       "vinfast-shop",
       "vinfast-vf8-2024",
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -7634,7 +7961,8 @@
        ],
        "sourceIds": [
         "vinfast-shop",
-        "vnexpress-vcar"
+        "vnexpress-vcar",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -7755,6 +8083,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2026",
+         "kind": "market",
+         "minVND": 745000000,
+         "maxVND": 805000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 3 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -7995,7 +8334,31 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8470.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2025",
+       "kind": "market",
+       "minVND": 675000000,
+       "maxVND": 829000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 18 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      },
+      {
+       "label": "Xe cũ đời 2022",
+       "kind": "market",
+       "minVND": 550000000,
+       "maxVND": 645000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 20 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "vinfast-vf-9",
@@ -9336,7 +9699,8 @@
      "aliases": [],
      "bodyType": "suv",
      "sourceIds": [
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -9417,7 +9781,20 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:VinFast_LUX_SA2.0_-_Mondial_de_l%27Automobile_de_Paris_2018_-_003_(cropped).jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2020",
+       "kind": "market",
+       "minVND": 465000000,
+       "maxVND": 556000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 17 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "vinfast-president",
@@ -9532,7 +9909,8 @@
       "vnexpress-vcar",
       "wikipedia-honda-city",
       "honda-price",
-      "official-honda-city"
+      "official-honda-city",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -9682,7 +10060,8 @@
        ],
        "sourceIds": [
         "wikipedia-honda-city",
-        "official-honda-city"
+        "official-honda-city",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -9735,7 +10114,20 @@
         }
        ],
        "yearTo": 2026,
-       "note": "Năm kết thúc lấy theo năm bản kế tiếp ra mắt."
+       "note": "Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
+       "prices": [
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 420000000,
+         "maxVND": 495000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 17 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "honda-city-2020",
@@ -9746,7 +10138,8 @@
         "ice"
        ],
        "sourceIds": [
-        "wikipedia-honda-city"
+        "wikipedia-honda-city",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2023,
@@ -9758,7 +10151,31 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2022_Honda_City_1.5_GN2_(20220317)_01.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2022",
+         "kind": "market",
+         "minVND": 355000000,
+         "maxVND": 430000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2021",
+         "kind": "market",
+         "minVND": 360000000,
+         "maxVND": 425000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "honda-city-gm4-gm9",
@@ -10217,7 +10634,8 @@
      "bodyType": "sedan",
      "sourceIds": [
       "vnexpress-vcar",
-      "wikipedia-honda-accord"
+      "wikipedia-honda-accord",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -10230,7 +10648,8 @@
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. V-Car ghi dừng bán 01/2026.",
        "sourceIds": [
         "vnexpress-vcar",
-        "wikipedia-honda-accord"
+        "wikipedia-honda-accord",
+        "bonbanh"
        ],
        "colors": [],
        "yearFrom": 2017,
@@ -10292,7 +10711,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2018_Honda_Accord_front_4.1.18.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2022",
+         "kind": "market",
+         "minVND": 845000000,
+         "maxVND": 880000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 3 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "honda-accord-the-he-9",
@@ -10344,7 +10776,8 @@
       "vnexpress-vcar",
       "honda-price",
       "wikipedia-honda-cr-v",
-      "wikipedia-honda-cr-v-third-generation"
+      "wikipedia-honda-cr-v-third-generation",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -10543,11 +10976,25 @@
        ],
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
        "sourceIds": [
-        "wikipedia-honda-cr-v"
+        "wikipedia-honda-cr-v",
+        "bonbanh"
        ],
        "colors": [],
        "yearFrom": 2011,
-       "yearTo": 2016
+       "yearTo": 2016,
+       "prices": [
+        {
+         "label": "Xe cũ đời 2013",
+         "kind": "market",
+         "minVND": 336000000,
+         "maxVND": 375000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 5 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "honda-cr-v-2006",
@@ -10557,7 +11004,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-honda-cr-v-third-generation"
+        "wikipedia-honda-cr-v-third-generation",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -10567,7 +11015,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2006_Honda_CR-V_01.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2010",
+         "kind": "market",
+         "minVND": 199000000,
+         "maxVND": 279000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 6 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "honda-cr-v-2001",
@@ -10616,7 +11077,8 @@
       "vnexpress-vcar",
       "official-honda-hr-v",
       "honda-price",
-      "wikipedia-honda-hr-v"
+      "wikipedia-honda-hr-v",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -10771,7 +11233,8 @@
        ],
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
        "sourceIds": [
-        "wikipedia-honda-hr-v"
+        "wikipedia-honda-hr-v",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2025,
@@ -10783,7 +11246,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2023_Honda_HR-V_Advance_i-MMD_CVT_1.5.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2023",
+         "kind": "market",
+         "minVND": 519000000,
+         "maxVND": 669000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 7 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "honda-hr-v-2018",
@@ -10794,7 +11270,8 @@
         "ice"
        ],
        "sourceIds": [
-        "wikipedia-honda-hr-v"
+        "wikipedia-honda-hr-v",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2021,
@@ -10806,7 +11283,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2018_Honda_HR-V_VTi-S_wagon_(2018-08-27)_01.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2019",
+         "kind": "market",
+         "minVND": 388000000,
+         "maxVND": 470000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 3 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
@@ -11163,7 +11653,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-hyundai-i10",
-      "official-hyundai-grand-i10"
+      "official-hyundai-grand-i10",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -11178,7 +11669,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-hyundai-i10",
-        "official-hyundai-grand-i10"
+        "official-hyundai-grand-i10",
+        "bonbanh"
        ],
        "colors": [],
        "prices": [
@@ -11240,6 +11732,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 260000000,
+         "maxVND": 370000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 15 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -11326,7 +11829,8 @@
         "ice"
        ],
        "sourceIds": [
-        "wikipedia-hyundai-i10"
+        "wikipedia-hyundai-i10",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2021,
@@ -11339,7 +11843,31 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Hyundai_i10_1.2_Style_(II)_%E2%80%93_Frontansicht,_26._Dezember_2013,_D%C3%BCsseldorf.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2019",
+         "kind": "market",
+         "minVND": 175000000,
+         "maxVND": 295000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2018",
+         "kind": "market",
+         "minVND": 168000000,
+         "maxVND": 280000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
@@ -11366,7 +11894,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-hyundai-accent",
-      "official-hyundai-accent"
+      "official-hyundai-accent",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -11551,7 +12080,8 @@
        ],
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Lắp ráp tại Ninh Bình. Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
        "sourceIds": [
-        "wikipedia-hyundai-accent"
+        "wikipedia-hyundai-accent",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2024,
@@ -11563,7 +12093,20 @@
         "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Accent_SE_in_Olympus_Silver,_front_left,_08-30-2026.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2020",
+         "kind": "market",
+         "minVND": 270000000,
+         "maxVND": 360000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "hyundai-accent-2010",
@@ -11631,7 +12174,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-hyundai-elantra",
-      "official-hyundai-elantra"
+      "official-hyundai-elantra",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -11808,7 +12352,8 @@
        ],
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
        "sourceIds": [
-        "wikipedia-hyundai-elantra"
+        "wikipedia-hyundai-elantra",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2022,
@@ -11820,7 +12365,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2017_Hyundai_Elantra_(AD)_Elite_sedan_(2017-12-09)_01.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2019",
+         "kind": "market",
+         "minVND": 310000000,
+         "maxVND": 403000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 17 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "hyundai-elantra-2010",
@@ -12059,7 +12617,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-hyundai-creta",
-      "official-hyundai-creta"
+      "official-hyundai-creta",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -12236,11 +12795,36 @@
         "ice"
        ],
        "sourceIds": [
-        "wikipedia-hyundai-creta"
+        "wikipedia-hyundai-creta",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2025,
-       "note": "Năm kết thúc lấy theo năm bản kế tiếp ra mắt."
+       "note": "Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
+       "prices": [
+        {
+         "label": "Xe cũ đời 2023",
+         "kind": "market",
+         "minVND": 468000000,
+         "maxVND": 550000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 12 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2022",
+         "kind": "market",
+         "minVND": 455000000,
+         "maxVND": 535000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
@@ -12267,7 +12851,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-hyundai-stargazer",
-      "official-hyundai-stargazer"
+      "official-hyundai-stargazer",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -12281,7 +12866,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-hyundai-stargazer",
-        "official-hyundai-stargazer"
+        "official-hyundai-stargazer",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -12355,6 +12941,17 @@
          "sourceIds": [
           "vnexpress-vcar"
          ]
+        },
+        {
+         "label": "Xe cũ đời 2026",
+         "kind": "market",
+         "minVND": 445000000,
+         "maxVND": 570000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 7 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
+         ]
         }
        ],
        "specs": [
@@ -12418,7 +13015,8 @@
         "ice"
        ],
        "sourceIds": [
-        "wikipedia-hyundai-stargazer"
+        "wikipedia-hyundai-stargazer",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2026,
@@ -12430,7 +13028,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Hyundai_Stargazer_X_KS_Cartenz_1.5_Premium_Creamy_White_Pearl_with_Black_roof.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 355000000,
+         "maxVND": 475000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
@@ -12589,7 +13200,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-hyundai-tucson",
-      "official-hyundai-tucson"
+      "official-hyundai-tucson",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -12603,7 +13215,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-hyundai-tucson",
-        "official-hyundai-tucson"
+        "official-hyundai-tucson",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -12723,6 +13336,17 @@
          "sourceIds": [
           "vnexpress-vcar"
          ]
+        },
+        {
+         "label": "Xe cũ đời 2025",
+         "kind": "market",
+         "minVND": 680000000,
+         "maxVND": 885000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 19 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
         }
        ],
        "specs": [
@@ -12817,7 +13441,8 @@
        ],
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
        "sourceIds": [
-        "wikipedia-hyundai-tucson"
+        "wikipedia-hyundai-tucson",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2021,
@@ -12829,7 +13454,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_2.0_CRDi_4WD_Premium_(III)_%E2%80%93_Frontansicht,_5._September_2015,_D%C3%BCsseldorf_(colour_corrected).jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2020",
+         "kind": "market",
+         "minVND": 565000000,
+         "maxVND": 645000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "hyundai-tucson-2009",
@@ -12840,7 +13478,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-hyundai-tucson"
+        "wikipedia-hyundai-tucson",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -12849,7 +13488,20 @@
         "license": "Public domain",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2010_Hyundai_ix35_(LM)_Elite_wagon_02.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2011",
+         "kind": "market",
+         "minVND": 240000000,
+         "maxVND": 285000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 8 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "hyundai-tucson-2004",
@@ -12898,7 +13550,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-hyundai-santa-fe",
-      "official-hyundai-santa-fe"
+      "official-hyundai-santa-fe",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -13103,11 +13756,25 @@
         "hybrid"
        ],
        "sourceIds": [
-        "wikipedia-hyundai-santa-fe"
+        "wikipedia-hyundai-santa-fe",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2024,
-       "note": "Năm kết thúc lấy theo năm bản kế tiếp ra mắt."
+       "note": "Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
+       "prices": [
+        {
+         "label": "Xe cũ đời 2023",
+         "kind": "market",
+         "minVND": 920000000,
+         "maxVND": 1019000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "hyundai-santa-fe-tm",
@@ -13164,7 +13831,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-hyundai-santa-fe"
+        "wikipedia-hyundai-santa-fe",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -13173,7 +13841,20 @@
         "license": "Public domain",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2006-2007_Hyundai_Santa_Fe_(CM)_Elite_wagon_01.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2008",
+         "kind": "market",
+         "minVND": 165000000,
+         "maxVND": 245000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 14 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "hyundai-santa-fe-2000",
@@ -13783,7 +14464,8 @@
      "officialURL": "https://kiavietnam.com.vn/chi-tiet-san-pham/new-morning-2025",
      "sourceIds": [
       "vnexpress-vcar",
-      "wikipedia-kia-picanto"
+      "wikipedia-kia-picanto",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -13796,7 +14478,8 @@
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Lắp ráp tại Chu Lai từ 2020. Trang hãng không liệt kê màu.",
        "sourceIds": [
         "vnexpress-vcar",
-        "wikipedia-kia-picanto"
+        "wikipedia-kia-picanto",
+        "bonbanh"
        ],
        "colors": [],
        "yearFrom": 2017,
@@ -13849,6 +14532,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2022",
+         "kind": "market",
+         "minVND": 200000000,
+         "maxVND": 328000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 10 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -13914,7 +14608,8 @@
        ],
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
        "sourceIds": [
-        "wikipedia-kia-picanto"
+        "wikipedia-kia-picanto",
+        "bonbanh"
        ],
        "colors": [],
        "yearFrom": 2011,
@@ -13926,7 +14621,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by/3.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Kia_Picanto_F%C3%BCnft%C3%BCrer_Vision_1.0_CVVT_Schneewei%C3%9F.JPG",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2012",
+         "kind": "market",
+         "minVND": 76000000,
+         "maxVND": 220000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 18 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "kia-morning-2003",
@@ -14400,7 +15108,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-kia-k5",
-      "official-kia-k5"
+      "official-kia-k5",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -14414,7 +15123,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-kia-k5",
-        "official-kia-k5"
+        "official-kia-k5",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -14520,6 +15230,28 @@
          "sourceIds": [
           "vnexpress-vcar"
          ]
+        },
+        {
+         "label": "Xe cũ đời 2026",
+         "kind": "market",
+         "minVND": 730000000,
+         "maxVND": 845000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 6 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2022",
+         "kind": "market",
+         "minVND": 595000000,
+         "maxVND": 688000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 12 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
         }
        ],
        "specs": [
@@ -14621,7 +15353,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-kia-sonet",
-      "official-kia-sonet"
+      "official-kia-sonet",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -14636,7 +15369,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-kia-sonet",
-        "official-kia-sonet"
+        "official-kia-sonet",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -14696,6 +15430,17 @@
          "sourceIds": [
           "vnexpress-vcar"
          ]
+        },
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 458000000,
+         "maxVND": 535000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
+         ]
         }
        ],
        "specs": [
@@ -14729,7 +15474,7 @@
         },
         {
          "label": "Hộp số",
-         "value": "Smartstream CVT hoặc CVT",
+         "value": "CVT hoặc Smartstream CVT",
          "sourceIds": [
           "vnexpress-vcar"
          ]
@@ -14775,7 +15520,7 @@
       }
      ],
      "about": {
-      "text": "Sonet là mẫu crossover 5 chỗ, V-Car xếp vào nhóm xe nhỏ cỡ A+/B-, lắp ráp trong nước. Động cơ: Smartstream 1.5. Hộp số: Smartstream CVT hoặc CVT. Hệ dẫn động: FWD hoặc Cầu trước. Xe đang bán mới tại Việt Nam.",
+      "text": "Sonet là mẫu crossover 5 chỗ, V-Car xếp vào nhóm xe nhỏ cỡ A+/B-, lắp ráp trong nước. Động cơ: Smartstream 1.5. Hộp số: CVT hoặc Smartstream CVT. Hệ dẫn động: FWD hoặc Cầu trước. Xe đang bán mới tại Việt Nam.",
       "sourceIds": [
        "vnexpress-vcar"
       ]
@@ -14798,7 +15543,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-kia-seltos",
-      "official-kia-seltos"
+      "official-kia-seltos",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -14812,7 +15558,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-kia-seltos",
-        "official-kia-seltos"
+        "official-kia-seltos",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -14984,6 +15731,17 @@
          "sourceIds": [
           "vnexpress-vcar"
          ]
+        },
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 465000000,
+         "maxVND": 610000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 11 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
+         ]
         }
        ],
        "specs": [
@@ -15087,7 +15845,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-kia-carens",
-      "official-kia-carens"
+      "official-kia-carens",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -15101,7 +15860,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-kia-carens",
-        "official-kia-carens"
+        "official-kia-carens",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -15206,6 +15966,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2025",
+         "kind": "market",
+         "minVND": 550000000,
+         "maxVND": 619000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 4 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -15516,7 +16287,8 @@
       "vnexpress-vcar",
       "wikipedia-kia-sportage",
       "official-kia-sportage",
-      "kia-sportage-hev"
+      "kia-sportage-hev",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -15701,7 +16473,8 @@
         "ice"
        ],
        "sourceIds": [
-        "wikipedia-kia-sportage"
+        "wikipedia-kia-sportage",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2026,
@@ -15713,7 +16486,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2022_Kia_Sportage_GT-Line_ISG_HEV_Automatic_1.6_Front.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2022",
+         "kind": "market",
+         "minVND": 620000000,
+         "maxVND": 790000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 15 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "kia-sportage-2015",
@@ -15782,7 +16568,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-kia-sorento",
-      "official-kia-sorento"
+      "official-kia-sorento",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -15960,7 +16747,8 @@
        ],
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
        "sourceIds": [
-        "wikipedia-kia-sorento"
+        "wikipedia-kia-sorento",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2020,
@@ -15972,7 +16760,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2017_Kia_Sorento_KX-4_4X4_Automatic_2,2_Front.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2014",
+         "kind": "market",
+         "minVND": 315000000,
+         "maxVND": 373000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 5 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "kia-sorento-2009",
@@ -16043,7 +16844,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-kia-carnival",
-      "official-kia-carnival"
+      "official-kia-carnival",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -16058,7 +16860,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-kia-carnival",
-        "official-kia-carnival"
+        "official-kia-carnival",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -16139,6 +16942,17 @@
          "sourceIds": [
           "vnexpress-vcar"
          ]
+        },
+        {
+         "label": "Xe cũ đời 2025",
+         "kind": "market",
+         "minVND": 1220000000,
+         "maxVND": 1699000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
         }
        ],
        "specs": [
@@ -16165,7 +16979,7 @@
         },
         {
          "label": "Mô-men xoắn máy (Nm/vòng tua)",
-         "value": "265/1.500-4.500 hoặc 440/1.750-2.750",
+         "value": "440/1.750-2.750 hoặc 265/1.500-4.500",
          "sourceIds": [
           "vnexpress-vcar"
          ]
@@ -16210,7 +17024,8 @@
         "ice"
        ],
        "sourceIds": [
-        "wikipedia-kia-carnival"
+        "wikipedia-kia-carnival",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2024,
@@ -16222,7 +17037,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2022_Kia_Carnival_LX_in_Silky_Silver,_front_left.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2021",
+         "kind": "market",
+         "minVND": 750000000,
+         "maxVND": 950000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "kia-carnival-2015",
@@ -16376,7 +17204,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-mazda2",
-      "official-mazda-mazda2"
+      "official-mazda-mazda2",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -16535,7 +17364,8 @@
        ],
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
        "sourceIds": [
-        "wikipedia-mazda2"
+        "wikipedia-mazda2",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2023,
@@ -16547,7 +17377,42 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2015_Mazda2_(DJ)_Genki_hatchback_(2018-08-27)_01.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2019",
+         "kind": "market",
+         "minVND": 280000000,
+         "maxVND": 335000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 6 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2016",
+         "kind": "market",
+         "minVND": 230000000,
+         "maxVND": 285000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 10 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2014",
+         "kind": "market",
+         "minVND": 198000000,
+         "maxVND": 237000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 5 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "mazda-mazda2-2007",
@@ -16596,7 +17461,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-mazda3",
-      "official-mazda-mazda3"
+      "official-mazda-mazda3",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -16611,7 +17477,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-mazda3",
-        "official-mazda-mazda3"
+        "official-mazda-mazda3",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -16725,6 +17592,28 @@
          "sourceIds": [
           "vnexpress-vcar"
          ]
+        },
+        {
+         "label": "Xe cũ đời 2023",
+         "kind": "market",
+         "minVND": 475000000,
+         "maxVND": 535000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2022",
+         "kind": "market",
+         "minVND": 429000000,
+         "maxVND": 515000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
         }
        ],
        "specs": [
@@ -16789,7 +17678,8 @@
        ],
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
        "sourceIds": [
-        "wikipedia-mazda3"
+        "wikipedia-mazda3",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2019,
@@ -16801,7 +17691,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by/2.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2014_Mazda3_(BM)_SKYACTIV_hatchback_(2014-03-15)_01.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2013",
+         "kind": "market",
+         "minVND": 215000000,
+         "maxVND": 275000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 4 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "mazda-mazda3-2008",
@@ -16869,7 +17772,8 @@
      "bodyType": "sedan",
      "sourceIds": [
       "vnexpress-vcar",
-      "wikipedia-mazda6"
+      "wikipedia-mazda6",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -16883,7 +17787,8 @@
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Dừng bán 09/2025.",
        "sourceIds": [
         "vnexpress-vcar",
-        "wikipedia-mazda6"
+        "wikipedia-mazda6",
+        "bonbanh"
        ],
        "colors": [],
        "yearFrom": 2012,
@@ -16938,7 +17843,31 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2018_Mazda6_Sport_NAV%2B_Diesel_2.2_Front.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2021",
+         "kind": "market",
+         "minVND": 525000000,
+         "maxVND": 650000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 9 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2018",
+         "kind": "market",
+         "minVND": 415000000,
+         "maxVND": 479000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 5 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "mazda-mazda6-2007",
@@ -17009,7 +17938,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-mazda-cx-3",
-      "official-mazda-cx-3"
+      "official-mazda-cx-3",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -17193,7 +18123,20 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:2017_Mazda_CX-3_Sport_NAV_Automatic_2.0_Front.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2022",
+       "kind": "market",
+       "minVND": 419000000,
+       "maxVND": 588000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 7 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "mazda-cx-30",
@@ -17206,7 +18149,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-mazda-cx-30",
-      "official-mazda-cx-30"
+      "official-mazda-cx-30",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -17344,7 +18288,20 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:Mazda_CX-30_Touring,_2020_front.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2022",
+       "kind": "market",
+       "minVND": 560000000,
+       "maxVND": 599000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 3 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "mazda-cx-5",
@@ -17358,7 +18315,8 @@
       "wikipedia-mazda-cx-5",
       "mazda-cx5-new",
       "vnexpress-vcar",
-      "official-mazda-cx-5"
+      "official-mazda-cx-5",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -17372,7 +18330,8 @@
        "sourceIds": [
         "wikipedia-mazda-cx-5",
         "mazda-cx5-new",
-        "vnexpress-vcar"
+        "vnexpress-vcar",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -17445,6 +18404,17 @@
          "sourceIds": [
           "vnexpress-vcar"
          ]
+        },
+        {
+         "label": "Xe cũ đời 2025",
+         "kind": "market",
+         "minVND": 715000000,
+         "maxVND": 759000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 18 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
+         ]
         }
        ],
        "specs": [
@@ -17485,7 +18455,7 @@
         },
         {
          "label": "Hệ dẫn động",
-         "value": "AWD hoặc FWD",
+         "value": "FWD hoặc AWD",
          "sourceIds": [
           "vnexpress-vcar"
          ]
@@ -17606,7 +18576,8 @@
        ],
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
        "sourceIds": [
-        "wikipedia-mazda-cx-5"
+        "wikipedia-mazda-cx-5",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2017,
@@ -17618,11 +18589,35 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Mazda_CX-5_2.0_SKYACTIV-G_AWD_Sports-Line_%E2%80%93_Frontansicht,_3._September_2012,_D%C3%BCsseldorf.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2015",
+         "kind": "market",
+         "minVND": 348000000,
+         "maxVND": 400000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 7 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2014",
+         "kind": "market",
+         "minVND": 350000000,
+         "maxVND": 398000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 4 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
-      "text": "CX-5 là mẫu crossover 5 chỗ, V-Car xếp vào nhóm xe cỡ vừa hạng C, lắp ráp trong nước và nhập khẩu. Động cơ: 2.5 Skyactiv-G hoặc 2.5 Skyactiv-G Mild-Hybrid hoặc 2.5 Skyactiv-G HEV. Hộp số: 6AT. Hệ dẫn động: AWD hoặc FWD. Xe đang bán mới tại Việt Nam.",
+      "text": "CX-5 là mẫu crossover 5 chỗ, V-Car xếp vào nhóm xe cỡ vừa hạng C, lắp ráp trong nước và nhập khẩu. Động cơ: 2.5 Skyactiv-G hoặc 2.5 Skyactiv-G Mild-Hybrid hoặc 2.5 Skyactiv-G HEV. Hộp số: 6AT. Hệ dẫn động: FWD hoặc AWD. Xe đang bán mới tại Việt Nam.",
       "sourceIds": [
        "vnexpress-vcar"
       ]
@@ -17647,7 +18642,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-mazda-cx-8",
-      "official-mazda-cx-8"
+      "official-mazda-cx-8",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -17799,7 +18795,8 @@
         "ice"
        ],
        "sourceIds": [
-        "wikipedia-mazda-cx-8"
+        "wikipedia-mazda-cx-8",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2024,
@@ -17811,7 +18808,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Mazda_CX-8_Skyactiv-D_2.2_%E2%80%93_f_21032025.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2021",
+         "kind": "market",
+         "minVND": 575000000,
+         "maxVND": 830000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 8 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
@@ -18210,7 +19220,8 @@
      "bodyType": "pickup",
      "sourceIds": [
       "vnexpress-vcar",
-      "wikipedia-mazda-bt-50"
+      "wikipedia-mazda-bt-50",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -18290,7 +19301,8 @@
        ],
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
        "sourceIds": [
-        "wikipedia-mazda-bt-50"
+        "wikipedia-mazda-bt-50",
+        "bonbanh"
        ],
        "colors": [],
        "yearFrom": 2011,
@@ -18301,7 +19313,20 @@
         "license": "Public domain",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2013_Mazda_BT-50_(UP)_XTR_4WD_4-door_utility_(2015-07-24)_01.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2015",
+         "kind": "market",
+         "minVND": 255000000,
+         "maxVND": 325000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 13 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "mazda-bt-50-2006",
@@ -18371,7 +19396,8 @@
       "vnexpress-vcar",
       "wikipedia-ford-ranger-t6",
       "official-ford-ranger",
-      "wikipedia-ford-ranger-international"
+      "wikipedia-ford-ranger-international",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -18596,7 +19622,8 @@
        ],
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
        "sourceIds": [
-        "wikipedia-ford-ranger-t6"
+        "wikipedia-ford-ranger-t6",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2022,
@@ -18608,7 +19635,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Ford_Ranger_2.2_TDCi_Limited_Doppelkabine_(III)_%E2%80%93_Frontansicht,_6._April_2012,_Velbert.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2017",
+         "kind": "market",
+         "minVND": 350000000,
+         "maxVND": 520000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "ford-ranger-2006",
@@ -18825,7 +19865,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-ford-everest",
-      "official-ford-everest"
+      "official-ford-everest",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -19020,7 +20061,8 @@
        ],
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
        "sourceIds": [
-        "wikipedia-ford-everest"
+        "wikipedia-ford-everest",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2022,
@@ -19032,7 +20074,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Ford_Everest_U375_3.2_Titanium_4x4_Sunset.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2018",
+         "kind": "market",
+         "minVND": 570000000,
+         "maxVND": 725000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "ford-everest-2003",
@@ -19042,7 +20097,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-ford-everest"
+        "wikipedia-ford-everest",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -19052,7 +20108,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Ford_Everest_(first_generation)_(front),_Serdang.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2007",
+         "kind": "market",
+         "minVND": 115000000,
+         "maxVND": 175000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 10 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
@@ -19543,7 +20612,8 @@
      "aliases": [],
      "bodyType": "suv",
      "sourceIds": [
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -19624,7 +20694,42 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:2020_Ford_Explorer_XLT,_front_9.7.20.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2023",
+       "kind": "market",
+       "minVND": 1352000000,
+       "maxVND": 1650000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 13 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      },
+      {
+       "label": "Xe cũ đời 2018",
+       "kind": "market",
+       "minVND": 765000000,
+       "maxVND": 855000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 14 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      },
+      {
+       "label": "Xe cũ đời 2017",
+       "kind": "market",
+       "minVND": 630000000,
+       "maxVND": 810000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 9 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "ford-transit",
@@ -19684,7 +20789,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-mitsubishi-mirage",
-      "official-mitsubishi-attrage"
+      "official-mitsubishi-attrage",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -19824,7 +20930,20 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Attrage_Ho_Chi_Minh_City_front.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2016",
+       "kind": "market",
+       "minVND": 130000000,
+       "maxVND": 195000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 5 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "mitsubishi-xpander",
@@ -19835,7 +20954,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-mitsubishi-xpander",
-      "official-mitsubishi-xpander"
+      "official-mitsubishi-xpander",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -20002,11 +21122,25 @@
         "ice"
        ],
        "sourceIds": [
-        "wikipedia-mitsubishi-xpander"
+        "wikipedia-mitsubishi-xpander",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2025,
-       "note": "Năm kết thúc lấy theo năm bản kế tiếp ra mắt."
+       "note": "Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
+       "prices": [
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 429000000,
+         "maxVND": 499000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 12 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "mitsubishi-xpander-2020",
@@ -20076,7 +21210,8 @@
      "officialURL": "https://www.mitsubishi-motors.com.vn/new-xpander-cross",
      "sourceIds": [
       "wikipedia-mitsubishi-xpander",
-      "official-mitsubishi-xpander-cross"
+      "official-mitsubishi-xpander-cross",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -20088,7 +21223,8 @@
        ],
        "sourceIds": [
         "wikipedia-mitsubishi-xpander",
-        "official-mitsubishi-xpander-cross"
+        "official-mitsubishi-xpander-cross",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -20113,6 +21249,19 @@
          "hexIsApproximate": true,
          "sourceIds": [
           "official-mitsubishi-xpander-cross"
+         ]
+        }
+       ],
+       "prices": [
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 495000000,
+         "maxVND": 575000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 8 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ]
@@ -20869,7 +22018,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-mitsubishi-triton",
-      "official-mitsubishi-triton"
+      "official-mitsubishi-triton",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -21023,7 +22173,8 @@
        ],
        "note": "Năm bắt đầu là năm ra mắt quốc tế, có thể lệch năm bán tại Việt Nam. Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
        "sourceIds": [
-        "wikipedia-mitsubishi-triton"
+        "wikipedia-mitsubishi-triton",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2024,
@@ -21035,7 +22186,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2017_Mitsubishi_Triton_(MQ_MY18)_GLS_Double_Cab_4x4_utility_(2018-08-27)_01.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2017",
+         "kind": "market",
+         "minVND": 295000000,
+         "maxVND": 415000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 12 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "mitsubishi-triton-2005",
@@ -21046,7 +22210,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-mitsubishi-triton"
+        "wikipedia-mitsubishi-triton",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -21055,7 +22220,20 @@
         "license": "Public domain",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2007_Mitsubishi_Triton_(MN)_GLX-R_4-door_utility_(2007-10-12)_01.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2011",
+         "kind": "market",
+         "minVND": 135000000,
+         "maxVND": 179000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 3 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
@@ -21274,7 +22452,8 @@
      "bodyType": "mpv",
      "sourceIds": [
       "vnexpress-vcar",
-      "wikipedia-suzuki-ertiga"
+      "wikipedia-suzuki-ertiga",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -21287,7 +22466,8 @@
        ],
        "sourceIds": [
         "vnexpress-vcar",
-        "wikipedia-suzuki-ertiga"
+        "wikipedia-suzuki-ertiga",
+        "bonbanh"
        ],
        "colors": [],
        "prices": [
@@ -21319,6 +22499,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2022",
+         "kind": "market",
+         "minVND": 288000000,
+         "maxVND": 370000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 11 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -22035,7 +23226,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-nissan-almera",
-      "official-nissan-almera"
+      "official-nissan-almera",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -22194,7 +23386,8 @@
         "ice"
        ],
        "sourceIds": [
-        "wikipedia-nissan-almera"
+        "wikipedia-nissan-almera",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2024,
@@ -22206,7 +23399,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Nissan_Almera_N18_1.0_VL_Turbo_Gun_Metallic.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2023",
+         "kind": "market",
+         "minVND": 325000000,
+         "maxVND": 450000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 8 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "nissan-almera-2011",
@@ -22254,7 +23460,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "official-nissan-navara",
-      "wikipedia-nissan-navara"
+      "wikipedia-nissan-navara",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -22427,7 +23634,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-nissan-navara"
+        "wikipedia-nissan-navara",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -22436,7 +23644,20 @@
         "license": "Public domain",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2010_Nissan_Navara_(D40)_ST_4-door_utility_(2011-04-22)_01.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2012",
+         "kind": "market",
+         "minVND": 175000000,
+         "maxVND": 245000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 6 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
@@ -22828,7 +24049,8 @@
      "bodyType": "pickup",
      "sourceIds": [
       "vnexpress-vcar",
-      "wikipedia-isuzu-d-max"
+      "wikipedia-isuzu-d-max",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -22988,7 +24210,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-isuzu-d-max"
+        "wikipedia-isuzu-d-max",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -22998,7 +24221,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2015_Isuzu_D-Max_Utah_2.5.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2018",
+         "kind": "market",
+         "minVND": 365000000,
+         "maxVND": 385000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 3 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "isuzu-d-max-2002",
@@ -23403,7 +24639,8 @@
       "official-mercedes-benz-c-class",
       "wikipedia-mercedes-benz-c-class-w203",
       "wikipedia-mercedes-benz-c-class-w204",
-      "wikipedia-mercedes-benz-c-class-w205"
+      "wikipedia-mercedes-benz-c-class-w205",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -23558,7 +24795,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-mercedes-benz-c-class-w205"
+        "wikipedia-mercedes-benz-c-class-w205",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -23568,7 +24806,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C_200_Avantgarde_(W_205)_%E2%80%93_Frontansicht,_26._April_2014,_D%C3%BCsseldorf.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2021",
+         "kind": "market",
+         "minVND": 890000000,
+         "maxVND": 1299000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "mercedes-benz-c-class-2007",
@@ -23579,7 +24830,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-mercedes-benz-c-class-w204"
+        "wikipedia-mercedes-benz-c-class-w204",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -23589,7 +24841,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2008_Mercedes-Benz_C300_4MATIC_Sport_Sedan,_07-29-2022.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2012",
+         "kind": "market",
+         "minVND": 239000000,
+         "maxVND": 300000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 7 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "mercedes-benz-c-class-1999",
@@ -23640,7 +24905,8 @@
       "wikipedia-mercedes-benz-e-class-w211",
       "wikipedia-mercedes-benz-e-class-w212",
       "wikipedia-mercedes-benz-e-class-w213",
-      "official-mercedes-benz-viet-nam-brochure-e-class"
+      "official-mercedes-benz-viet-nam-brochure-e-class",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -23777,7 +25043,8 @@
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
         "wikipedia-mercedes-benz-e-class-w213",
-        "official-mercedes-benz-viet-nam-brochure-e-class"
+        "official-mercedes-benz-viet-nam-brochure-e-class",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -23815,7 +25082,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2019_Mercedes-Benz_E220d_SE_Automatic_2.0_Front.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2022",
+         "kind": "market",
+         "minVND": 1180000000,
+         "maxVND": 1780000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "mercedes-benz-e-class-2009",
@@ -24123,7 +25403,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-mercedes-benz-eqs",
-      "official-mercedes-benz-eqs"
+      "official-mercedes-benz-eqs",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -24137,7 +25418,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-mercedes-benz-eqs",
-        "official-mercedes-benz-eqs"
+        "official-mercedes-benz-eqs",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -24225,6 +25507,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2022",
+         "kind": "market",
+         "minVND": 2059000000,
+         "maxVND": 3099000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 5 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -24916,7 +26209,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "official-mercedes-benz-gle",
-      "wikipedia-mercedes-benz-gle"
+      "wikipedia-mercedes-benz-gle",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -25046,7 +26340,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-mercedes-benz-gle"
+        "wikipedia-mercedes-benz-gle",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -25056,7 +26351,31 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2020_Mercedes-Benz_GLE_350_4Matic_front_6.16.19.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2022",
+         "kind": "market",
+         "minVND": 2450000000,
+         "maxVND": 2999000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 10 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2020",
+         "kind": "market",
+         "minVND": 1850000000,
+         "maxVND": 2399000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 3 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "mercedes-benz-gle-2011",
@@ -25067,7 +26386,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-mercedes-benz-gle"
+        "wikipedia-mercedes-benz-gle",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -25077,7 +26397,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_ML_350_BlueTEC_4MATIC_(W_166)_%E2%80%93_Frontansicht,_8._September_2013,_B%C3%B6sensell.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2016",
+         "kind": "market",
+         "minVND": 899000000,
+         "maxVND": 1079000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 4 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "mercedes-benz-gle-2005",
@@ -25124,7 +26457,8 @@
      "sourceIds": [
       "official-mercedes-benz-gls",
       "wikipedia-mercedes-benz-gls",
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -25136,7 +26470,8 @@
        "sourceIds": [
         "official-mercedes-benz-gls",
         "wikipedia-mercedes-benz-gls",
-        "vnexpress-vcar"
+        "vnexpress-vcar",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -25201,6 +26536,28 @@
          "sourceIds": [
           "vnexpress-vcar"
          ]
+        },
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 4750000000,
+         "maxVND": 4890000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 3 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2022",
+         "kind": "market",
+         "minVND": 3450000000,
+         "maxVND": 6188000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
         }
        ],
        "specs": [
@@ -25257,7 +26614,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-mercedes-benz-gls"
+        "wikipedia-mercedes-benz-gls",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -25267,7 +26625,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GL_350_BlueTEC_4MATIC_Sport-Paket_AMG_(X_166)_%E2%80%93_Frontansicht,_31._Dezember_2012,_D%C3%BCsseldorf.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2017",
+         "kind": "market",
+         "minVND": 1099000000,
+         "maxVND": 1290000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 4 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "mercedes-benz-gls-2006",
@@ -25311,7 +26682,8 @@
      "aliases": [],
      "bodyType": "crossover",
      "sourceIds": [
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -25323,7 +26695,8 @@
        ],
        "note": "Thời điểm theo VnExpress V-Car, có thể là đợt nâng cấp chứ không phải thế hệ mới.",
        "sourceIds": [
-        "vnexpress-vcar"
+        "vnexpress-vcar",
+        "bonbanh"
        ],
        "colors": [],
        "prices": [
@@ -25335,6 +26708,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2025",
+         "kind": "market",
+         "minVND": 1790000000,
+         "maxVND": 2239000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 3 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -25818,7 +27202,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "official-mercedes-benz-v-class",
-      "wikipedia-mercedes-benz-vito"
+      "wikipedia-mercedes-benz-vito",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -25831,7 +27216,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "official-mercedes-benz-v-class",
-        "wikipedia-mercedes-benz-vito"
+        "wikipedia-mercedes-benz-vito",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -25952,6 +27338,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2020",
+         "kind": "market",
+         "minVND": 1099000000,
+         "maxVND": 1199000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 3 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -26186,7 +27583,8 @@
      ],
      "bodyType": "sedan",
      "sourceIds": [
-      "wikipedia-mercedes-benz-cla"
+      "wikipedia-mercedes-benz-cla",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -26219,7 +27617,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-mercedes-benz-cla"
+        "wikipedia-mercedes-benz-cla",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -26229,7 +27628,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLA_180_Urban_(C_117)_%E2%80%93_Frontansicht,_18._August_2013,_Hilden.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2015",
+         "kind": "market",
+         "minVND": 375000000,
+         "maxVND": 535000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 3 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
@@ -26339,7 +27751,8 @@
       "wikipedia-bmw-3-series-e46",
       "wikipedia-bmw-3-series-e90",
       "wikipedia-bmw-3-series-f30",
-      "official-bmw-viet-nam-thong-so-3-series"
+      "official-bmw-viet-nam-thong-so-3-series",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -26508,7 +27921,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-bmw-3-series-e90"
+        "wikipedia-bmw-3-series-e90",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -26517,7 +27931,20 @@
         "license": "Public domain",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2005-2008_BMW_320i_(E90)_sedan_(2011-07-17)_01.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2007",
+         "kind": "market",
+         "minVND": 105000000,
+         "maxVND": 599000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 4 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "bmw-3-series-1997",
@@ -26565,7 +27992,8 @@
       "vnexpress-vcar",
       "wikipedia-bmw-4-series-g22",
       "wikipedia-bmw-4-series-f32",
-      "official-bmw-viet-nam-thong-so-430i-gran-coupe"
+      "official-bmw-viet-nam-thong-so-430i-gran-coupe",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -26579,7 +28007,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-bmw-4-series-g22",
-        "official-bmw-viet-nam-thong-so-430i-gran-coupe"
+        "official-bmw-viet-nam-thong-so-430i-gran-coupe",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -26665,6 +28094,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2023",
+         "kind": "market",
+         "minVND": 2390000000,
+         "maxVND": 2699000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 16 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -26771,7 +28211,8 @@
       "wikipedia-bmw-5-series-f10",
       "wikipedia-bmw-5-series-g30",
       "official-bmw-viet-nam-thong-so-520i-moi",
-      "official-bmw-viet-nam-thong-so-5-series"
+      "official-bmw-viet-nam-thong-so-5-series",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -26911,7 +28352,8 @@
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
         "wikipedia-bmw-5-series-g30",
-        "official-bmw-viet-nam-thong-so-5-series"
+        "official-bmw-viet-nam-thong-so-5-series",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -26958,7 +28400,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2018_BMW_520d_M_Sport_Automatic_2.0_(1).jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2016",
+         "kind": "market",
+         "minVND": 495000000,
+         "maxVND": 640000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 8 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "bmw-5-series-2009",
@@ -27704,7 +29159,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-bmw-x4",
-      "official-bmw-viet-nam-thong-so-x4"
+      "official-bmw-viet-nam-thong-so-x4",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -27868,7 +29324,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-bmw-x4"
+        "wikipedia-bmw-x4",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -27878,7 +29335,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2018_BMW_X4_xDrive20d_M_Sport_Automatic_2.0.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2020",
+         "kind": "market",
+         "minVND": 1500000000,
+         "maxVND": 1590000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 12 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "bmw-x4-2014",
@@ -27930,7 +29400,8 @@
       "wikipedia-bmw-x5-e70",
       "wikipedia-bmw-x5-f15",
       "wikipedia-bmw-x5-g05",
-      "official-bmw-viet-nam-thong-so-x5"
+      "official-bmw-viet-nam-thong-so-x5",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -28063,7 +29534,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-bmw-x5-f15"
+        "wikipedia-bmw-x5-f15",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -28073,7 +29545,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2016_BMW_X5_xDrive40d_M_Sport_Automatic_3.0_Front.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2017",
+         "kind": "market",
+         "minVND": 1029000000,
+         "maxVND": 1390000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 4 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "bmw-x5-2006",
@@ -29142,7 +30627,8 @@
      ],
      "bodyType": "hatchback",
      "sourceIds": [
-      "wikipedia-bmw-1-series"
+      "wikipedia-bmw-1-series",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -29175,7 +30661,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-bmw-1-series"
+        "wikipedia-bmw-1-series",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -29185,7 +30672,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:BMW_118i_Urban_Line_(F20)_%E2%80%93_Frontansicht,_10._M%C3%A4rz_2012,_D%C3%BCsseldorf.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2018",
+         "kind": "market",
+         "minVND": 539000000,
+         "maxVND": 599000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 9 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "bmw-1-series-2004",
@@ -30357,7 +31857,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-porsche-panamera",
-      "official-porsche-viet-nam-cau-hinh-panamera"
+      "official-porsche-viet-nam-cau-hinh-panamera",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -30593,7 +32094,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-porsche-panamera"
+        "wikipedia-porsche-panamera",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -30603,7 +32105,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:JAIA18_Porsche_Panamera_4_E-Hybrid_97ABE1_1.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2022",
+         "kind": "market",
+         "minVND": 3570000000,
+         "maxVND": 4879000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 5 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "porsche-panamera-2009",
@@ -30650,7 +32165,8 @@
       "vnexpress-vcar",
       "wikipedia-porsche-macan",
       "official-porsche-viet-nam-cau-hinh-macan-xang",
-      "official-porsche-viet-nam-cau-hinh-macan-dien"
+      "official-porsche-viet-nam-cau-hinh-macan-dien",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -30664,7 +32180,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-porsche-macan",
-        "official-porsche-viet-nam-cau-hinh-macan-dien"
+        "official-porsche-viet-nam-cau-hinh-macan-dien",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -30843,6 +32360,17 @@
          "sourceIds": [
           "vnexpress-vcar"
          ]
+        },
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 3600000000,
+         "maxVND": 4650000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 5 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
+         ]
         }
        ],
        "specs": [
@@ -30916,7 +32444,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-porsche-macan",
-        "official-porsche-viet-nam-cau-hinh-macan-xang"
+        "official-porsche-viet-nam-cau-hinh-macan-xang",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -31050,6 +32579,17 @@
          "sourceIds": [
           "vnexpress-vcar"
          ]
+        },
+        {
+         "label": "Xe cũ đời 2022",
+         "kind": "market",
+         "minVND": 2555000000,
+         "maxVND": 2999000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
+         ]
         }
        ],
        "specs": [
@@ -31121,9 +32661,23 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-porsche-macan"
+        "wikipedia-porsche-macan",
+        "bonbanh"
        ],
-       "colors": []
+       "colors": [],
+       "prices": [
+        {
+         "label": "Xe cũ đời 2016",
+         "kind": "market",
+         "minVND": 1099000000,
+         "maxVND": 1550000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 9 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
@@ -31149,7 +32703,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-porsche-cayenne",
-      "official-porsche-viet-nam-cau-hinh-cayenne"
+      "official-porsche-viet-nam-cau-hinh-cayenne",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -31362,7 +32917,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-porsche-cayenne"
+        "wikipedia-porsche-cayenne",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -31372,7 +32928,31 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2018_Porsche_Cayenne_V8_Turbo_Tiptronic_4.0_Front.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2021",
+         "kind": "market",
+         "minVND": 3450000000,
+         "maxVND": 4199000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 11 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2018",
+         "kind": "market",
+         "minVND": 2250000000,
+         "maxVND": 2879000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 10 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "porsche-cayenne-2010",
@@ -31662,7 +33242,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-audi-a4",
-      "official-audi-viet-nam-catalogue-a4"
+      "official-audi-viet-nam-catalogue-a4",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -31863,7 +33444,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-audi-a4"
+        "wikipedia-audi-a4",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -31872,7 +33454,20 @@
         "license": "Public domain",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2009_Audi_A4_(8K_MY10)_2.0_TDI_sedan_(2015-07-09)_01.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2014",
+         "kind": "market",
+         "minVND": 330000000,
+         "maxVND": 390000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 3 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "audi-a4-2004",
@@ -32139,7 +33734,8 @@
       "vnexpress-vcar",
       "wikipedia-audi-a6",
       "official-audi-viet-nam-catalogue-a6-c9",
-      "official-audi-viet-nam-catalogue-a6-10-2024"
+      "official-audi-viet-nam-catalogue-a6-10-2024",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -32301,7 +33897,8 @@
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
         "wikipedia-audi-a6",
-        "official-audi-viet-nam-catalogue-a6-10-2024"
+        "official-audi-viet-nam-catalogue-a6-10-2024",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -32384,7 +33981,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2018_Audi_A6_TDi_Quattro_Front.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2021",
+         "kind": "market",
+         "minVND": 1180000000,
+         "maxVND": 1389000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 7 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "audi-a6-2011",
@@ -32395,9 +34005,23 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-audi-a6"
+        "wikipedia-audi-a6",
+        "bonbanh"
        ],
-       "colors": []
+       "colors": [],
+       "prices": [
+        {
+         "label": "Xe cũ đời 2013",
+         "kind": "market",
+         "minVND": 275000000,
+         "maxVND": 450000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 8 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "audi-a6-2004",
@@ -34977,7 +36601,8 @@
      "bodyType": "sedan",
      "sourceIds": [
       "vnexpress-vcar",
-      "wikipedia-lexus-es"
+      "wikipedia-lexus-es",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -35027,13 +36652,6 @@
        ],
        "specs": [
         {
-         "label": "Kiểu động cơ",
-         "value": "4 xi-lanh thẳng hàng",
-         "sourceIds": [
-          "vnexpress-vcar"
-         ]
-        },
-        {
          "label": "Công suất mô-tơ điện",
          "value": "201 hoặc 338 mã lực",
          "sourceIds": [
@@ -35065,7 +36683,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-lexus-es"
+        "wikipedia-lexus-es",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -35075,7 +36694,31 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Lexus_ES_300h_(AXZH10)_IMG_3881.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2021",
+         "kind": "market",
+         "minVND": 1650000000,
+         "maxVND": 1939000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 9 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2018",
+         "kind": "market",
+         "minVND": 1159000000,
+         "maxVND": 1399000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 4 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "lexus-es-2012",
@@ -35119,7 +36762,7 @@
       }
      ],
      "about": {
-      "text": "ES là mẫu sedan 5 chỗ, V-Car xếp vào nhóm xe sang cỡ trung, nhập khẩu. Động cơ: 4 xi-lanh thẳng hàng. Hộp số: e-CVT. Hệ dẫn động: Cầu trước hoặc AWD. Xe đang bán mới tại Việt Nam.",
+      "text": "ES là mẫu sedan 5 chỗ, V-Car xếp vào nhóm xe sang cỡ trung, nhập khẩu. Hộp số: e-CVT. Hệ dẫn động: Cầu trước hoặc AWD. Xe đang bán mới tại Việt Nam.",
       "sourceIds": [
        "vnexpress-vcar"
       ]
@@ -35140,7 +36783,8 @@
      "bodyType": "sedan",
      "sourceIds": [
       "vnexpress-vcar",
-      "wikipedia-lexus-ls"
+      "wikipedia-lexus-ls",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -35240,7 +36884,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-lexus-ls"
+        "wikipedia-lexus-ls",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -35250,7 +36895,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Lexus_LS_600h_front.JPG",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2007",
+         "kind": "market",
+         "minVND": 395000000,
+         "maxVND": 815000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 10 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
@@ -35411,7 +37069,8 @@
      "sourceIds": [
       "vnexpress-vcar",
       "wikipedia-lexus-rx",
-      "official-lexus-rx-catalogue"
+      "official-lexus-rx-catalogue",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -35426,7 +37085,8 @@
        "sourceIds": [
         "vnexpress-vcar",
         "wikipedia-lexus-rx",
-        "official-lexus-rx-catalogue"
+        "official-lexus-rx-catalogue",
+        "bonbanh"
        ],
        "colors": [
         {
@@ -35569,6 +37229,17 @@
          "sourceIds": [
           "vnexpress-vcar"
          ]
+        },
+        {
+         "label": "Xe cũ đời 2023",
+         "kind": "market",
+         "minVND": 2699000000,
+         "maxVND": 3250000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
+         ]
         }
        ],
        "specs": [
@@ -35640,7 +37311,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-lexus-rx"
+        "wikipedia-lexus-rx",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -35650,7 +37322,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2018_Lexus_RX_450h_Luxury_CVT_3.5_Front.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2022",
+         "kind": "market",
+         "minVND": 2360000000,
+         "maxVND": 2620000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "lexus-rx-2008",
@@ -35715,7 +37400,8 @@
      "bodyType": "suv",
      "sourceIds": [
       "vnexpress-vcar",
-      "wikipedia-lexus-gx"
+      "wikipedia-lexus-gx",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -35805,7 +37491,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-lexus-gx"
+        "wikipedia-lexus-gx",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -35815,7 +37502,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2010_Lexus_GX_460,_front_5.1.23.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2022",
+         "kind": "market",
+         "minVND": 4000000000,
+         "maxVND": 4679000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 5 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "lexus-gx-2002",
@@ -35826,7 +37526,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-lexus-gx"
+        "wikipedia-lexus-gx",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -35836,7 +37537,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Lexus_GX_470_(UZJ120)_IMG_3345.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2008",
+         "kind": "market",
+         "minVND": 520000000,
+         "maxVND": 680000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 5 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
@@ -35861,7 +37575,8 @@
      "bodyType": "suv",
      "sourceIds": [
       "vnexpress-vcar",
-      "wikipedia-lexus-lx"
+      "wikipedia-lexus-lx",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -35874,7 +37589,8 @@
        "note": "Thời điểm theo VnExpress V-Car, có thể là đợt nâng cấp chứ không phải thế hệ mới.",
        "sourceIds": [
         "vnexpress-vcar",
-        "wikipedia-lexus-lx"
+        "wikipedia-lexus-lx",
+        "bonbanh"
        ],
        "colors": [],
        "code": "J310",
@@ -35907,6 +37623,28 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 6700000000,
+         "maxVND": 7500000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 20 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2023",
+         "kind": "market",
+         "minVND": 6850000000,
+         "maxVND": 8500000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 12 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -36161,7 +37899,8 @@
      "bodyType": "sedan",
      "sourceIds": [
       "vnexpress-vcar",
-      "wikipedia-mg-5"
+      "wikipedia-mg-5",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -36172,7 +37911,8 @@
         "ice"
        ],
        "sourceIds": [
-        "vnexpress-vcar"
+        "vnexpress-vcar",
+        "bonbanh"
        ],
        "colors": [],
        "prices": [
@@ -36204,6 +37944,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2023",
+         "kind": "market",
+         "minVND": 315000000,
+         "maxVND": 379000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 15 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -36299,7 +38050,8 @@
      "bodyType": "crossover",
      "sourceIds": [
       "vnexpress-vcar",
-      "wikipedia-mg-zs-crossover"
+      "wikipedia-mg-zs-crossover",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -36388,11 +38140,25 @@
        ],
        "sourceIds": [
         "vnexpress-vcar",
-        "wikipedia-mg-zs-crossover"
+        "wikipedia-mg-zs-crossover",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2026,
-       "note": "Năm kết thúc lấy theo năm bản kế tiếp ra mắt."
+       "note": "Năm kết thúc lấy theo năm bản kế tiếp ra mắt.",
+       "prices": [
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 359000000,
+         "maxVND": 399000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 17 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "mg-zs-2020",
@@ -36441,7 +38207,8 @@
      ],
      "bodyType": "crossover",
      "sourceIds": [
-      "wikipedia-mg-hs"
+      "wikipedia-mg-hs",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -36453,9 +38220,23 @@
         "ice"
        ],
        "sourceIds": [
-        "wikipedia-mg-hs"
+        "wikipedia-mg-hs",
+        "bonbanh"
        ],
-       "colors": []
+       "colors": [],
+       "prices": [
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 499000000,
+         "maxVND": 539000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 4 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "mg-hs-2020",
@@ -36466,7 +38247,8 @@
         "ice"
        ],
        "sourceIds": [
-        "wikipedia-mg-hs"
+        "wikipedia-mg-hs",
+        "bonbanh"
        ],
        "colors": [],
        "yearTo": 2024,
@@ -36478,7 +38260,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:2022_MG_HS_Excite_front.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2020",
+         "kind": "market",
+         "minVND": 355000000,
+         "maxVND": 413000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 4 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
@@ -38500,7 +40295,8 @@
      "bodyType": "crossover",
      "officialURL": "https://peugeotvietnam.vn/san-pham/2008.html",
      "sourceIds": [
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -38603,7 +40399,20 @@
       "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:2023_Peugeot_2008_in_Vertigo_Blue,_front_left,_06-08-2025.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2021",
+       "kind": "market",
+       "minVND": 430000000,
+       "maxVND": 469000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 11 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "peugeot-3008",
@@ -38612,7 +40421,8 @@
      "bodyType": "crossover",
      "officialURL": "https://peugeotvietnam.vn/san-pham/3008.html",
      "sourceIds": [
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -38708,7 +40518,20 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:Peugeot_3008_Hybrid_136_e-DSC6_Allure_(III)_%E2%80%93_f_09022025.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2020",
+       "kind": "market",
+       "minVND": 468000000,
+       "maxVND": 610000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 13 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "peugeot-408",
@@ -39563,7 +41386,8 @@
      "bodyType": "suv",
      "sourceIds": [
       "vnexpress-vcar",
-      "official-volkswagen-viet-nam-catalogue-teramont"
+      "official-volkswagen-viet-nam-catalogue-teramont",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -39698,7 +41522,20 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Atlas_SE,_front_3.24.23.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2022",
+       "kind": "market",
+       "minVND": 1150000000,
+       "maxVND": 1395000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 5 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "volkswagen-teramont-x",
@@ -40442,7 +42279,8 @@
      "aliases": [],
      "bodyType": "crossover",
      "sourceIds": [
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -40523,7 +42361,20 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:VW_T-Cross_Style_(Facelift)_%E2%80%93_f_22022025.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2023",
+       "kind": "market",
+       "minVND": 649000000,
+       "maxVND": 688000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 4 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "volkswagen-virtus",
@@ -40946,7 +42797,8 @@
      "aliases": [],
      "bodyType": "crossover",
      "sourceIds": [
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -41050,7 +42902,42 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:2018_Volvo_XC60_R-Design_D5_P-Pulse_2.0_Front.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2024",
+       "kind": "market",
+       "minVND": 1629000000,
+       "maxVND": 1880000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 6 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      },
+      {
+       "label": "Xe cũ đời 2022",
+       "kind": "market",
+       "minVND": 1200000000,
+       "maxVND": 1790000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 18 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      },
+      {
+       "label": "Xe cũ đời 2021",
+       "kind": "market",
+       "minVND": 1050000000,
+       "maxVND": 1250000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 5 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "volvo-xc90",
@@ -41058,7 +42945,8 @@
      "aliases": [],
      "bodyType": "suv",
      "sourceIds": [
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -41143,7 +43031,20 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:Volvo_XC90_T8_AWD_Plug-in_Hybrid_Plus_(II,_2._Facelift)_%E2%80%93_f_03102025.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2019",
+       "kind": "market",
+       "minVND": 1285000000,
+       "maxVND": 1750000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 7 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "volvo-s90",
@@ -41151,7 +43052,8 @@
      "aliases": [],
      "bodyType": "sedan",
      "sourceIds": [
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -41244,7 +43146,20 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:2018_Volvo_S90_T5_Momentum_front_4.6.18.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2024",
+       "kind": "market",
+       "minVND": 1699000000,
+       "maxVND": 2250000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 5 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "volvo-v60-cross-country",
@@ -41608,7 +43523,8 @@
      "aliases": [],
      "bodyType": "suv",
      "sourceIds": [
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -41710,7 +43626,20 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2020",
+       "kind": "market",
+       "minVND": 4200000000,
+       "maxVND": 5850000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 17 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "land-rover-range-rover-sport",
@@ -42282,7 +44211,8 @@
      "aliases": [],
      "bodyType": "suv",
      "sourceIds": [
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -42294,7 +44224,8 @@
        ],
        "note": "Thời điểm theo VnExpress V-Car, có thể là đợt nâng cấp chứ không phải thế hệ mới.",
        "sourceIds": [
-        "vnexpress-vcar"
+        "vnexpress-vcar",
+        "bonbanh"
        ],
        "colors": [],
        "prices": [
@@ -42306,6 +44237,17 @@
          "asOf": "2026-12-27",
          "sourceIds": [
           "vnexpress-vcar"
+         ]
+        },
+        {
+         "label": "Xe cũ đời 2024",
+         "kind": "market",
+         "minVND": 5899000000,
+         "maxVND": 6950000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 3 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
          ]
         }
        ],
@@ -42921,7 +44863,8 @@
      "bodyType": "suv",
      "sourceIds": [
       "vnexpress-vcar",
-      "wikipedia-subaru-forester"
+      "wikipedia-subaru-forester",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -43033,7 +44976,20 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:2025_Subaru_Forester_Hybrid_Touring_in_Brilliant_Bronze_Metallic,_front_right.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2023",
+       "kind": "market",
+       "minVND": 650000000,
+       "maxVND": 700000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 6 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "subaru-outback",
@@ -44488,7 +46444,8 @@
      "aliases": [],
      "bodyType": "crossover",
      "sourceIds": [
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -44594,7 +46551,20 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:Coolray_Front.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2025",
+       "kind": "market",
+       "minVND": 385000000,
+       "maxVND": 450000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 5 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "geely-okavango",
@@ -44803,19 +46773,12 @@
          "sourceIds": [
           "vnexpress-vcar"
          ]
-        },
-        {
-         "label": "Hệ dẫn động",
-         "value": "2WD hoặc AWD",
-         "sourceIds": [
-          "vnexpress-vcar"
-         ]
         }
        ]
       }
      ],
      "about": {
-      "text": "Monjaro là mẫu SUV 5 chỗ, V-Car xếp vào nhóm xe cỡ trung hạng D, nhập khẩu. Động cơ: 1.5 Turbo hoặc 2.0 Turbo. Hộp số: 3DHT hoặc 8AT. Hệ dẫn động: 2WD hoặc AWD. Xe đang bán mới tại Việt Nam.",
+      "text": "Monjaro là mẫu SUV 5 chỗ, V-Car xếp vào nhóm xe cỡ trung hạng D, nhập khẩu. Động cơ: 1.5 Turbo hoặc 2.0 Turbo. Hộp số: 3DHT hoặc 8AT. Xe đang bán mới tại Việt Nam.",
       "sourceIds": [
        "vnexpress-vcar"
       ]
@@ -46145,7 +48108,8 @@
      "aliases": [],
      "bodyType": "suv",
      "sourceIds": [
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -46258,7 +48222,20 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceURL": "https://commons.wikimedia.org/wiki/File:2018_Jeep_Wrangler_Unlimited_Sport_4-door_front_6.10.18.jpg",
       "transparent": true
-     }
+     },
+     "prices": [
+      {
+       "label": "Xe cũ đời 2023",
+       "kind": "market",
+       "minVND": 2479000000,
+       "maxVND": 2599000000,
+       "asOf": "2026-12-27",
+       "note": "Theo 7 tin rao trên Bonbanh.",
+       "sourceIds": [
+        "bonbanh"
+       ]
+      }
+     ]
     },
     {
      "id": "jeep-gladiator",
@@ -47637,7 +49614,8 @@
      "bodyType": "suv",
      "sourceIds": [
       "wikipedia-jaguar-f-pace",
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -47652,7 +49630,8 @@
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
         "wikipedia-jaguar-f-pace",
-        "vnexpress-vcar"
+        "vnexpress-vcar",
+        "bonbanh"
        ],
        "colors": [],
        "specs": [
@@ -47713,7 +49692,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Jaguar_F-Pace_AWD_20d_registered_March_2019_1999cc_01_(cropped).jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2016",
+         "kind": "market",
+         "minVND": 899000000,
+         "maxVND": 1099000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 5 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       }
      ],
      "about": {
@@ -48300,7 +50292,8 @@
      "bodyType": "sedan",
      "sourceIds": [
       "wikipedia-bentley-flying-spur-2005",
-      "vnexpress-vcar"
+      "vnexpress-vcar",
+      "bonbanh"
      ],
      "generations": [
       {
@@ -48396,7 +50389,8 @@
        "powertrains": [],
        "note": "Năm theo Wikipedia là năm sản xuất trên thế giới, có thể lệch năm bán tại Việt Nam.",
        "sourceIds": [
-        "wikipedia-bentley-flying-spur-2005"
+        "wikipedia-bentley-flying-spur-2005",
+        "bonbanh"
        ],
        "colors": [],
        "image": {
@@ -48406,7 +50400,20 @@
         "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
         "sourceURL": "https://commons.wikimedia.org/wiki/File:Bentley_Flying_Spur_%E2%80%93_Frontansicht_(2),_12._August_2013,_D%C3%BCsseldorf.jpg",
         "transparent": true
-       }
+       },
+       "prices": [
+        {
+         "label": "Xe cũ đời 2014",
+         "kind": "market",
+         "minVND": 3200000000,
+         "maxVND": 3330000000,
+         "asOf": "2026-12-27",
+         "note": "Theo 3 tin rao trên Bonbanh.",
+         "sourceIds": [
+          "bonbanh"
+         ]
+        }
+       ]
       },
       {
        "id": "bentley-flying-spur-2005",
