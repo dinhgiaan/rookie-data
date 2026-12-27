@@ -1,0 +1,1479 @@
+{
+ "models": {
+  "toyota-vios": {
+   "vcar": "toyota-vios-147",
+   "bonbanh": "toyota-vios",
+   "year": 2023
+  },
+  "toyota-wigo": {
+   "vcar": "toyota-wigo-145",
+   "bonbanh": "toyota-wigo",
+   "year": 2023
+  },
+  "toyota-raize": {
+   "vcar": "toyota-raize-196",
+   "bonbanh": "toyota-raize",
+   "year": 2021
+  },
+  "toyota-avanza-premio": {
+   "vcar": "toyota-avanza-151",
+   "bonbanh": "toyota-avanza",
+   "year": 2022
+  },
+  "toyota-veloz-cross": {
+   "vcar": "toyota-veloz-cross-205",
+   "bonbanh": "toyota-veloz",
+   "year": 2022
+  },
+  "toyota-yaris-cross": {
+   "vcar": "toyota-yaris-cross-241",
+   "bonbanh": "toyota-yaris-cross",
+   "year": 2026
+  },
+  "toyota-yaris": {
+   "vcar": "toyota-yaris-188",
+   "bonbanh": "toyota-yaris",
+   "year": 2021
+  },
+  "toyota-corolla-altis": {
+   "vcar": "toyota-corolla-altis-148",
+   "bonbanh": "toyota-corolla_altis",
+   "year": 2023
+  },
+  "toyota-corolla-cross": {
+   "vcar": "toyota-corolla-cross-158",
+   "bonbanh": "toyota-corolla_cross",
+   "year": 2024
+  },
+  "toyota-camry": {
+   "vcar": "toyota-camry-149",
+   "bonbanh": "toyota-camry",
+   "year": 2024
+  },
+  "toyota-innova": {
+   "vcar": "toyota-innova-152",
+   "bonbanh": "toyota-innova",
+   "exclude": "cross",
+   "year": 2021
+  },
+  "toyota-innova-cross": {
+   "vcar": "toyota-innova-cross-250",
+   "bonbanh": "toyota-innova",
+   "include": "cross",
+   "year": 2023
+  },
+  "toyota-fortuner": {
+   "vcar": "toyota-fortuner-153",
+   "bonbanh": "toyota-fortuner",
+   "year": 2024
+  },
+  "toyota-land-cruiser-prado": {
+   "vcar": "toyota-land-cruiser-prado-157",
+   "bonbanh": "toyota-prado",
+   "year": 2024
+  },
+  "toyota-land-cruiser": {
+   "vcar": "toyota-land-cruiser-156",
+   "bonbanh": "toyota-land_cruiser",
+   "year": 2026
+  },
+  "toyota-land-cruiser-fj": {
+   "vcar": "toyota-land-cruiser-fj-339",
+   "year": 2026
+  },
+  "toyota-hilux": {
+   "vcar": "toyota-hilux-159",
+   "bonbanh": "toyota-hilux",
+   "year": 2026
+  },
+  "toyota-alphard": {
+   "vcar": "toyota-alphard-160",
+   "bonbanh": "toyota-alphard",
+   "year": 2023
+  },
+  "toyota-rush": {
+   "vcar": "toyota-rush-150",
+   "bonbanh": "toyota-rush"
+  },
+  "vinfast-vf-2": {
+   "vcar": "vinfast-vf-2-336",
+   "bonbanh": "vinfast-vf2",
+   "year": 2026
+  },
+  "vinfast-vf-3": {
+   "vcar": "vinfast-vf-3-264",
+   "bonbanh": "vinfast-vf3",
+   "year": 2024
+  },
+  "vinfast-vf-5": {
+   "vcar": "vinfast-vf-5-218",
+   "bonbanh": "vinfast-vf5",
+   "year": 2026
+  },
+  "vinfast-herio-green": {
+   "vcar": "vinfast-herio-green-306",
+   "bonbanh": "vinfast-herio-green",
+   "year": 2023
+  },
+  "vinfast-vf-6": {
+   "vcar": "vinfast-vf-6-248",
+   "bonbanh": "vinfast-vf6",
+   "year": 2026
+  },
+  "vinfast-vf-7": {
+   "vcar": "vinfast-vf-7-253",
+   "bonbanh": "vinfast-vf7",
+   "year": 2023
+  },
+  "vinfast-vf-8": {
+   "vcar": "vinfast-vf-8-208",
+   "bonbanh": "vinfast-vf8",
+   "year": 2026
+  },
+  "vinfast-vf-9": {
+   "vcar": "vinfast-vf-9-225",
+   "bonbanh": "vinfast-vf9",
+   "year": 2023
+  },
+  "vinfast-vf-e34": {
+   "vcar": "vinfast-vf-e34-177",
+   "bonbanh": "vinfast-vf-e34",
+   "year": 2021
+  },
+  "vinfast-nerio-green": {
+   "vcar": "vinfast-nerio-green-300",
+   "bonbanh": "vinfast-nerio-green",
+   "year": 2025
+  },
+  "vinfast-vf-mpv-7": {
+   "vcar": "vinfast-vf-mpv-7-322",
+   "bonbanh": "vinfast-vf-mpv-7",
+   "year": 2026
+  },
+  "vinfast-limo-green": {
+   "vcar": "vinfast-limo-green-304",
+   "bonbanh": "vinfast-limo-green",
+   "year": 2025
+  },
+  "vinfast-vf-wild": {
+   "vcar": "vinfast-vf-wild-343",
+   "bonbanh": "vinfast-vf-wild",
+   "year": 2026
+  },
+  "vinfast-minio-green": {
+   "vcar": "vinfast-minio-green-326",
+   "bonbanh": "vinfast-minio-green",
+   "year": 2025
+  },
+  "vinfast-ec-van": {
+   "vcar": "vinfast-ec-van-321",
+   "bonbanh": "vinfast-ec-van",
+   "year": 2025
+  },
+  "vinfast-fadil": {
+   "vcar": "vinfast-fadil-161",
+   "bonbanh": "vinfast-fadil"
+  },
+  "vinfast-lux-a2-0": {
+   "vcar": "vinfast-lux-a2-0-162",
+   "bonbanh": "vinfast-lux_a_2.0"
+  },
+  "vinfast-lux-sa2-0": {
+   "vcar": "vinfast-lux-sa2-0-163",
+   "bonbanh": "vinfast-lux_sa_2.0"
+  },
+  "vinfast-president": {
+   "vcar": "vinfast-president-176",
+   "bonbanh": "vinfast-president"
+  },
+  "honda-city": {
+   "vcar": "honda-city-41",
+   "bonbanh": "honda-city",
+   "year": 2026
+  },
+  "honda-civic": {
+   "vcar": "honda-civic-42",
+   "bonbanh": "honda-civic",
+   "exclude": "type ?r",
+   "year": 2024
+  },
+  "honda-civic-type-r": {
+   "vcar": "honda-civic-type-r-222",
+   "bonbanh": "honda-civic",
+   "include": "type ?r"
+  },
+  "honda-accord": {
+   "vcar": "honda-accord-45",
+   "bonbanh": "honda-accord"
+  },
+  "honda-cr-v": {
+   "vcar": "honda-cr-v-44",
+   "bonbanh": "honda-crv",
+   "year": 2026
+  },
+  "honda-hr-v": {
+   "vcar": "honda-hr-v-43",
+   "bonbanh": "honda-hrv",
+   "year": 2025
+  },
+  "honda-br-v": {
+   "vcar": "honda-br-v-233",
+   "bonbanh": "honda-br_v",
+   "year": 2023
+  },
+  "honda-brio": {
+   "vcar": "honda-brio-40",
+   "bonbanh": "honda-brio"
+  },
+  "hyundai-grand-i10": {
+   "vcar": "hyundai-i10-46",
+   "bonbanh": "hyundai-i10",
+   "year": 2024
+  },
+  "hyundai-accent": {
+   "vcar": "hyundai-accent-47",
+   "bonbanh": "hyundai-accent",
+   "year": 2024
+  },
+  "hyundai-elantra": {
+   "vcar": "hyundai-elantra-49",
+   "bonbanh": "hyundai-elantra",
+   "year": 2022
+  },
+  "hyundai-venue": {
+   "vcar": "hyundai-venue-255",
+   "bonbanh": "hyundai-venue",
+   "year": 2023
+  },
+  "hyundai-creta": {
+   "vcar": "hyundai-creta-204",
+   "bonbanh": "hyundai-creta",
+   "year": 2025
+  },
+  "hyundai-stargazer": {
+   "vcar": "hyundai-stargazer-210",
+   "bonbanh": "hyundai-stargazer",
+   "year": 2026
+  },
+  "hyundai-custin": {
+   "vcar": "hyundai-custin-239",
+   "bonbanh": "hyundai-custin",
+   "year": 2023
+  },
+  "hyundai-tucson": {
+   "vcar": "hyundai-tucson-50",
+   "bonbanh": "hyundai-tucson",
+   "year": 2026
+  },
+  "hyundai-santa-fe": {
+   "vcar": "hyundai-santa-fe-51",
+   "bonbanh": "hyundai-santafe",
+   "year": 2025
+  },
+  "hyundai-palisade": {
+   "bonbanh": "hyundai-palisade",
+   "exclude": "hybrid|hev"
+  },
+  "hyundai-palisade-hybrid": {
+   "bonbanh": "hyundai-palisade",
+   "include": "hybrid|hev",
+   "vcar": "hyundai-palisade-240",
+   "year": 2026
+  },
+  "hyundai-ioniq-5": {
+   "vcar": "hyundai-ioniq-5-234",
+   "bonbanh": "hyundai-ioniq-5",
+   "year": 2023
+  },
+  "hyundai-kona": {
+   "vcar": "hyundai-kona-48",
+   "bonbanh": "hyundai-kona"
+  },
+  "kia-morning": {
+   "vcar": "kia-morning-66",
+   "bonbanh": "kia-morning",
+   "year": 2022
+  },
+  "kia-soluto": {
+   "vcar": "kia-soluto-67",
+   "bonbanh": "kia-soluto",
+   "year": 2021
+  },
+  "kia-k3": {
+   "vcar": "kia-k3-190",
+   "bonbanh": "kia-k3",
+   "year": 2022
+  },
+  "kia-k5": {
+   "vcar": "kia-k5-194",
+   "bonbanh": "kia-k5",
+   "year": 2021
+  },
+  "kia-sonet": {
+   "vcar": "kia-sonet-193",
+   "bonbanh": "kia-sonet",
+   "year": 2024
+  },
+  "kia-seltos": {
+   "vcar": "kia-seltos-68",
+   "bonbanh": "kia-seltos",
+   "year": 2024
+  },
+  "kia-carens": {
+   "vcar": "kia-carens-212",
+   "bonbanh": "kia-carens",
+   "exclude": "clavis",
+   "year": 2022
+  },
+  "kia-carens-clavis": {
+   "vcar": "kia-carens-clavis-353",
+   "bonbanh": "kia-carens",
+   "include": "clavis",
+   "year": 2026
+  },
+  "kia-rondo": {
+   "vcar": "kia-rondo-73",
+   "bonbanh": "kia-rondo"
+  },
+  "kia-sportage": {
+   "vcar": "kia-sportage-206",
+   "bonbanh": "kia-sportage",
+   "year": 2026
+  },
+  "kia-sorento": {
+   "vcar": "kia-sorento-71",
+   "bonbanh": "kia-sorento",
+   "year": 2026
+  },
+  "kia-carnival": {
+   "vcar": "kia-carnival-192",
+   "bonbanh": "kia-carnival",
+   "year": 2026
+  },
+  "kia-quoris": {
+   "vcar": "kia-quoris-174",
+   "bonbanh": "kia-quoris"
+  },
+  "mazda-mazda2": {
+   "vcar": "mazda-mazda2-95",
+   "bonbanh": "mazda-2",
+   "year": 2023
+  },
+  "mazda-mazda3": {
+   "vcar": "mazda-mazda3-97",
+   "bonbanh": "mazda-3",
+   "year": 2021
+  },
+  "mazda-mazda6": {
+   "vcar": "mazda-mazda6-98",
+   "bonbanh": "mazda-6"
+  },
+  "mazda-cx-3": {
+   "vcar": "mazda-cx-3-96",
+   "bonbanh": "mazda-cx3",
+   "year": 2025
+  },
+  "mazda-cx-30": {
+   "vcar": "mazda-cx-30-99",
+   "bonbanh": "mazda-cx-30",
+   "year": 2021
+  },
+  "mazda-cx-5": {
+   "vcar": "mazda-cx-5-100",
+   "bonbanh": "mazda-cx5",
+   "year": 2026
+  },
+  "mazda-cx-8": {
+   "vcar": "mazda-cx-8-101",
+   "bonbanh": "mazda-cx8",
+   "year": 2024
+  },
+  "mazda-cx-60": {
+   "vcar": "mazda-cx-60-335",
+   "bonbanh": "mazda-cx-60",
+   "year": 2026
+  },
+  "mazda-cx-90": {
+   "vcar": "mazda-cx-90-334",
+   "bonbanh": "mazda-cx-90",
+   "year": 2026
+  },
+  "mazda-mx-5": {
+   "vcar": "mazda-mx-5-333",
+   "bonbanh": "mazda-mx_5",
+   "year": 2026
+  },
+  "mazda-bt-50": {
+   "vcar": "mazda-bt-50-102",
+   "bonbanh": "mazda-bt50"
+  },
+  "ford-ranger": {
+   "vcar": "ford-ranger-39",
+   "bonbanh": "ford-ranger",
+   "exclude": "raptor",
+   "year": 2026
+  },
+  "ford-ranger-raptor": {
+   "vcar": "ford-ranger-raptor-226",
+   "bonbanh": "ford-ranger",
+   "include": "raptor",
+   "year": 2026
+  },
+  "ford-everest": {
+   "vcar": "ford-everest-38",
+   "bonbanh": "ford-everest",
+   "year": 2026
+  },
+  "ford-territory": {
+   "vcar": "ford-territory-209",
+   "bonbanh": "ford-territory",
+   "year": 2026
+  },
+  "ford-mustang-mach-e": {
+   "vcar": "ford-mustang-mach-e-305",
+   "bonbanh": "ford-mustang",
+   "include": "mach",
+   "year": 2025
+  },
+  "ford-ecosport": {
+   "vcar": "ford-ecosport-36",
+   "bonbanh": "ford-ecosport"
+  },
+  "ford-explorer": {
+   "vcar": "ford-explorer-202",
+   "bonbanh": "ford-explorer"
+  },
+  "ford-transit": {
+   "bonbanh": "ford-transit"
+  },
+  "mitsubishi-attrage": {
+   "vcar": "mitsubishi-attrage-121",
+   "bonbanh": "mitsubishi-attrage",
+   "year": 2021
+  },
+  "mitsubishi-xpander": {
+   "vcar": "mitsubishi-xpander-125",
+   "bonbanh": "mitsubishi-xpander",
+   "exclude": "cross",
+   "year": 2025
+  },
+  "mitsubishi-xpander-cross": {
+   "bonbanh": "mitsubishi-xpander",
+   "include": "cross"
+  },
+  "mitsubishi-xforce": {
+   "vcar": "mitsubishi-xforce-260",
+   "bonbanh": "mitsubishi-xforce",
+   "year": 2026
+  },
+  "mitsubishi-destinator": {
+   "vcar": "mitsubishi-destinator-319",
+   "bonbanh": "mitsubishi-destinator",
+   "year": 2025
+  },
+  "mitsubishi-outlander": {
+   "vcar": "mitsubishi-outlander-122",
+   "bonbanh": "mitsubishi-outlander",
+   "year": 2026
+  },
+  "mitsubishi-pajero-sport": {
+   "vcar": "mitsubishi-pajero-sport-124",
+   "bonbanh": "mitsubishi-pajero-sport",
+   "year": 2023
+  },
+  "mitsubishi-triton": {
+   "vcar": "mitsubishi-triton-123",
+   "bonbanh": "mitsubishi-triton",
+   "year": 2024
+  },
+  "suzuki-xl7": {
+   "vcar": "suzuki-xl7-144",
+   "bonbanh": "suzuki-xl7",
+   "year": 2026
+  },
+  "suzuki-ertiga": {
+   "vcar": "suzuki-ertiga-hybrid-143",
+   "bonbanh": "suzuki-ertiga",
+   "year": 2022
+  },
+  "suzuki-fronx": {
+   "vcar": "suzuki-fronx-310",
+   "bonbanh": "suzuki-fronx",
+   "year": 2025
+  },
+  "suzuki-swift": {
+   "vcar": "suzuki-swift-141",
+   "bonbanh": "suzuki-swift",
+   "year": 2025
+  },
+  "suzuki-jimny": {
+   "vcar": "suzuki-jimny-263",
+   "bonbanh": "suzuki-jimny",
+   "year": 2024
+  },
+  "suzuki-ciaz": {
+   "vcar": "suzuki-ciaz-142",
+   "bonbanh": "suzuki-ciaz",
+   "year": 2021
+  },
+  "nissan-almera": {
+   "vcar": "nissan-almera-178",
+   "bonbanh": "nissan-almera",
+   "year": 2024
+  },
+  "nissan-navara": {
+   "vcar": "nissan-navara-126",
+   "bonbanh": "nissan-navara",
+   "year": 2024
+  },
+  "nissan-kicks-e-power": {
+   "vcar": "nissan-kicks-211",
+   "bonbanh": "nissan-kicks",
+   "year": 2022
+  },
+  "nissan-patrol": {
+   "vcar": "nissan-patrol-360",
+   "bonbanh": "nissan-patrol",
+   "year": 2026
+  },
+  "isuzu-d-max": {
+   "vcar": "isuzu-d-max-56",
+   "bonbanh": "isuzu-dmax",
+   "year": 2024
+  },
+  "isuzu-mu-x": {
+   "vcar": "isuzu-mu-x-55",
+   "bonbanh": "isuzu-mu-x",
+   "year": 2025
+  },
+  "mercedes-benz-a-class": {
+   "vcar": "mercedes-a-class-103",
+   "bonbanh": "mercedes_benz-a_class"
+  },
+  "mercedes-benz-c-class": {
+   "vcar": "mercedes-c-class-104",
+   "bonbanh": "mercedes_benz-c_class",
+   "year": 2022
+  },
+  "mercedes-benz-e-class": {
+   "vcar": "mercedes-e-class-105",
+   "bonbanh": "mercedes_benz-e_class",
+   "year": 2025
+  },
+  "mercedes-benz-s-class": {
+   "vcar": "mercedes-s-class-106",
+   "bonbanh": "mercedes_benz-s_class",
+   "year": 2026
+  },
+  "mercedes-benz-eqs": {
+   "vcar": "mercedes-eqs-220",
+   "bonbanh": "mercedes_benz-eqs",
+   "exclude": "suv",
+   "year": 2022
+  },
+  "mercedes-benz-cla-dien": {
+   "vcar": "mercedes-cla-electric-350",
+   "year": 2026
+  },
+  "mercedes-benz-gla": {
+   "vcar": "mercedes-gla-215",
+   "bonbanh": "mercedes_benz-gla_class",
+   "year": 2022
+  },
+  "mercedes-benz-glb": {
+   "vcar": "mercedes-glb-108",
+   "bonbanh": "mercedes_benz-glb",
+   "year": 2021
+  },
+  "mercedes-benz-glc": {
+   "vcar": "mercedes-glc-107",
+   "bonbanh": "mercedes_benz-glc",
+   "year": 2026
+  },
+  "mercedes-benz-gle": {
+   "vcar": "mercedes-gle-109",
+   "bonbanh": "mercedes_benz-gle_class",
+   "year": 2025
+  },
+  "mercedes-benz-gls": {
+   "vcar": "mercedes-gls-110",
+   "bonbanh": "mercedes_benz-gls",
+   "year": 2026
+  },
+  "mercedes-benz-eqb": {
+   "vcar": "mercedes-eqb-246",
+   "bonbanh": "mercedes_benz-eqb",
+   "year": 2025
+  },
+  "mercedes-benz-eqe-suv": {
+   "vcar": "mercedes-eqe-suv-247",
+   "bonbanh": "mercedes_benz-eqe",
+   "year": 2023
+  },
+  "mercedes-benz-eqs-suv": {
+   "vcar": "mercedes-eqs-suv-242",
+   "bonbanh": "mercedes_benz-eqs",
+   "include": "suv",
+   "year": 2023
+  },
+  "mercedes-benz-g-class-dien": {
+   "vcar": "mercedes-g-580-294",
+   "year": 2025
+  },
+  "mercedes-benz-v-class": {
+   "vcar": "mercedes-v-class-113",
+   "bonbanh": "mercedes_benz-v_class",
+   "year": 2021
+  },
+  "mercedes-benz-amg-gt": {
+   "bonbanh": "mercedes_benz-amg-gt"
+  },
+  "mercedes-benz-sl": {
+   "vcar": "mercedes-amg-sl-254",
+   "bonbanh": "mercedes_benz-sl_class",
+   "year": 2023
+  },
+  "bmw-3-series": {
+   "vcar": "bmw-series-3-23",
+   "bonbanh": "bmw-3_series",
+   "year": 2021
+  },
+  "bmw-4-series": {
+   "vcar": "bmw-series-4-199",
+   "bonbanh": "bmw-4_series",
+   "year": 2021
+  },
+  "bmw-5-series": {
+   "vcar": "bmw-series-5-24",
+   "bonbanh": "bmw-5_series",
+   "year": 2025
+  },
+  "bmw-7-series": {
+   "vcar": "bmw-series-7-25",
+   "bonbanh": "bmw-7_series",
+   "year": 2023
+  },
+  "bmw-8-series": {
+   "vcar": "bmw-series-8-228",
+   "bonbanh": "bmw-8_series"
+  },
+  "bmw-x1": {
+   "vcar": "bmw-x1-26",
+   "bonbanh": "bmw-x1",
+   "year": 2026
+  },
+  "bmw-x3": {
+   "vcar": "bmw-x3-27",
+   "bonbanh": "bmw-x3",
+   "year": 2025
+  },
+  "bmw-x4": {
+   "vcar": "bmw-x4-28",
+   "bonbanh": "bmw-x4",
+   "year": 2022
+  },
+  "bmw-x5": {
+   "vcar": "bmw-x5-29",
+   "bonbanh": "bmw-x5",
+   "year": 2023
+  },
+  "bmw-x6": {
+   "vcar": "bmw-x6-30",
+   "bonbanh": "bmw-x6",
+   "year": 2021
+  },
+  "bmw-x7": {
+   "vcar": "bmw-x7-31",
+   "bonbanh": "bmw-x7",
+   "year": 2023
+  },
+  "bmw-z4": {
+   "vcar": "bmw-z4-roadster-32",
+   "bonbanh": "bmw-z4",
+   "year": 2021
+  },
+  "bmw-ix3": {
+   "vcar": "bmw-ix3-235",
+   "bonbanh": "bmw-ix3",
+   "year": 2023
+  },
+  "bmw-i4": {
+   "vcar": "bmw-i4-236",
+   "bonbanh": "bmw-i4",
+   "year": 2023
+  },
+  "bmw-i7": {
+   "vcar": "bmw-i7-227",
+   "bonbanh": "bmw-i7",
+   "year": 2023
+  },
+  "porsche-718": {
+   "vcar": "porsche-718-131",
+   "bonbanh": "porsche-718",
+   "year": 2021
+  },
+  "porsche-911": {
+   "vcar": "porsche-911-132",
+   "bonbanh": "porsche-911",
+   "year": 2025
+  },
+  "porsche-taycan": {
+   "vcar": "porsche-taycan-133",
+   "bonbanh": "porsche-taycan",
+   "year": 2024
+  },
+  "porsche-panamera": {
+   "vcar": "porsche-panamera-134",
+   "bonbanh": "porsche-panamera",
+   "year": 2024
+  },
+  "porsche-macan": {
+   "bonbanh": "porsche-macan",
+   "vcarByGeneration": {
+    "porsche-macan-2022": "porsche-macan-135",
+    "porsche-macan-2024": "porsche-macan-ev-288"
+   }
+  },
+  "porsche-cayenne": {
+   "vcar": "porsche-cayenne-136",
+   "bonbanh": "porsche-cayenne",
+   "year": 2023
+  },
+  "audi-a4": {
+   "vcar": "audi-a4-1",
+   "bonbanh": "audi-a4",
+   "year": 2024
+  },
+  "audi-a5": {
+   "vcar": "audi-a5-299",
+   "bonbanh": "audi-a5",
+   "year": 2025
+  },
+  "audi-a6": {
+   "vcar": "audi-a6-2",
+   "bonbanh": "audi-a6",
+   "year": 2025
+  },
+  "audi-a7-sportback": {
+   "vcar": "audi-a7-sportback-3",
+   "bonbanh": "audi-a7",
+   "year": 2024
+  },
+  "audi-s6": {
+   "vcar": "audi-s6-330",
+   "bonbanh": "audi-s6",
+   "year": 2026
+  },
+  "audi-q2": {
+   "vcar": "audi-q2-5",
+   "bonbanh": "audi-q2",
+   "year": 2021
+  },
+  "audi-q3": {
+   "vcar": "audi-q3-6",
+   "bonbanh": "audi-q3",
+   "year": 2026
+  },
+  "audi-q5": {
+   "vcar": "audi-q5-7",
+   "bonbanh": "audi-q5",
+   "year": 2026
+  },
+  "audi-q6-e-tron": {
+   "vcar": "audi-q6-e-tron-298",
+   "year": 2025
+  },
+  "audi-q7": {
+   "vcar": "audi-q7-8",
+   "bonbanh": "audi-q7",
+   "year": 2024
+  },
+  "audi-q8": {
+   "vcar": "audi-q8-9",
+   "bonbanh": "audi-q8",
+   "year": 2024
+  },
+  "audi-q8-e-tron": {
+   "vcar": "audi-q8-e-tron-268",
+   "year": 2024
+  },
+  "audi-e-tron-gt": {
+   "vcar": "audi-e-tron-gt-219",
+   "bonbanh": "audi-e-tron-gt",
+   "year": 2022
+  },
+  "lexus-is": {
+   "vcar": "lexus-is-84",
+   "bonbanh": "lexus-is"
+  },
+  "lexus-es": {
+   "vcar": "lexus-es-85",
+   "bonbanh": "lexus-es",
+   "year": 2026
+  },
+  "lexus-ls": {
+   "vcar": "lexus-ls-86",
+   "bonbanh": "lexus-ls",
+   "year": 2021
+  },
+  "lexus-nx": {
+   "vcar": "lexus-nx-88",
+   "bonbanh": "lexus-nx",
+   "year": 2022
+  },
+  "lexus-rx": {
+   "vcar": "lexus-rx-89",
+   "bonbanh": "lexus-rx",
+   "year": 2023
+  },
+  "lexus-gx": {
+   "vcar": "lexus-gx-175",
+   "bonbanh": "lexus-gx",
+   "year": 2024
+  },
+  "lexus-lx": {
+   "vcar": "lexus-lx-90",
+   "bonbanh": "lexus-lx",
+   "year": 2022
+  },
+  "lexus-lm": {
+   "vcar": "lexus-lm-91",
+   "bonbanh": "lexus-lm",
+   "year": 2024
+  },
+  "mg-mg5": {
+   "vcar": "mg-mg5-203",
+   "bonbanh": "mg-5",
+   "year": 2023
+  },
+  "mg-zs": {
+   "vcar": "mg-zs-114",
+   "bonbanh": "mg-zs",
+   "year": 2026
+  },
+  "mg-hs": {
+   "bonbanh": "mg-hs"
+  },
+  "mg-rx5": {
+   "vcar": "mg-rx5-245",
+   "bonbanh": "mg-rx5"
+  },
+  "mg-mg7": {
+   "vcar": "mg-mg7-275",
+   "bonbanh": "mg-7",
+   "year": 2024
+  },
+  "mg-mg4-ev": {
+   "vcar": "mg-mg4-ev-265",
+   "bonbanh": "mg-4",
+   "year": 2024
+  },
+  "mg-cyberster": {
+   "vcar": "mg-cyberster-281",
+   "bonbanh": "mg-cyberster",
+   "year": 2024
+  },
+  "mg-g50": {
+   "vcar": "mg-g50-293",
+   "bonbanh": "mg-g50",
+   "year": 2025
+  },
+  "mg-mg-gt": {
+   "vcar": "mg-gt-345",
+   "bonbanh": "mg-gt",
+   "year": 2026
+  },
+  "byd-dolphin": {
+   "vcar": "byd-dolphin-269",
+   "bonbanh": "byd-dolphin",
+   "year": 2026
+  },
+  "byd-atto-2": {
+   "vcar": "byd-atto-2-297",
+   "bonbanh": "byd-atto-2",
+   "year": 2025
+  },
+  "byd-atto-3": {
+   "vcar": "byd-atto-3-266",
+   "bonbanh": "byd-atto-3",
+   "year": 2024
+  },
+  "byd-seal": {
+   "vcar": "byd-seal-267",
+   "bonbanh": "byd-seal",
+   "year": 2024
+  },
+  "byd-seal-5": {
+   "vcar": "byd-seal-5-309",
+   "bonbanh": "byd-seal-5",
+   "year": 2025
+  },
+  "byd-sealion-5": {
+   "vcar": "byd-sealion-5-347",
+   "bonbanh": "byd-sealion-5",
+   "year": 2026
+  },
+  "byd-sealion-6": {
+   "vcar": "byd-sealion-6-295",
+   "bonbanh": "byd-sealion-6",
+   "year": 2025
+  },
+  "byd-sealion-8": {
+   "vcar": "byd-sealion-8-296",
+   "bonbanh": "byd-sealion-8",
+   "year": 2025
+  },
+  "byd-m6": {
+   "vcar": "byd-m6-280",
+   "bonbanh": "byd-m6",
+   "year": 2024
+  },
+  "byd-m9": {
+   "vcar": "byd-m9-315",
+   "bonbanh": "byd-m9",
+   "year": 2025
+  },
+  "byd-han": {
+   "vcar": "byd-han-283",
+   "bonbanh": "byd-han",
+   "year": 2024
+  },
+  "peugeot-2008": {
+   "vcar": "peugeot-2008-127",
+   "bonbanh": "peugeot-2008",
+   "year": 2025
+  },
+  "peugeot-3008": {
+   "vcar": "peugeot-3008-128",
+   "bonbanh": "peugeot-3008",
+   "year": 2026
+  },
+  "peugeot-408": {
+   "vcar": "peugeot-408-251",
+   "bonbanh": "peugeot-408",
+   "year": 2023
+  },
+  "peugeot-5008": {
+   "vcar": "peugeot-5008-129",
+   "bonbanh": "peugeot-5008",
+   "year": 2026
+  },
+  "peugeot-traveller": {
+   "vcar": "peugeot-traveller-130",
+   "bonbanh": "peugeot-traveller",
+   "year": 2021
+  },
+  "volkswagen-golf": {
+   "vcar": "volkswagen-golf-etsi-314",
+   "bonbanh": "volkswagen-golf",
+   "year": 2025
+  },
+  "volkswagen-golf-r": {
+   "vcar": "volkswagen-golf-r-performance-320",
+   "year": 2025
+  },
+  "volkswagen-tiguan": {
+   "vcar": "volkswagen-tiguan-165",
+   "bonbanh": "volkswagen-tiguan",
+   "year": 2024
+  },
+  "volkswagen-teramont": {
+   "vcar": "volkswagen-teramont-191",
+   "bonbanh": "volkswagen-teramont",
+   "year": 2024
+  },
+  "volkswagen-teramont-x": {
+   "vcar": "volkswagen-teramont-x-261",
+   "bonbanh": "volkswagen-teramont-x",
+   "year": 2024
+  },
+  "volkswagen-teramont-pro": {
+   "vcar": "volkswagen-teramont-pro-323",
+   "year": 2026
+  },
+  "volkswagen-touareg": {
+   "vcar": "volkswagen-touareg-217",
+   "bonbanh": "volkswagen-touareg",
+   "year": 2025
+  },
+  "volkswagen-viloran": {
+   "vcar": "volkswagen-viloran-259",
+   "bonbanh": "volkswagen-viloran",
+   "year": 2023
+  },
+  "volkswagen-id-era-9x": {
+   "vcar": "volkswagen-id-era-9x-362",
+   "bonbanh": "volkswagen-id-era-9x",
+   "year": 2026
+  },
+  "volkswagen-polo": {
+   "vcar": "volkswagen-polo-164",
+   "bonbanh": "volkswagen-polo"
+  },
+  "volkswagen-t-cross": {
+   "vcar": "volkswagen-t-cross-207",
+   "bonbanh": "volkswagen-t-cross"
+  },
+  "volkswagen-virtus": {
+   "vcar": "volkswagen-virtus-224",
+   "bonbanh": "volkswagen-virtus"
+  },
+  "volkswagen-passat": {
+   "vcar": "volkswagen-passat-166",
+   "bonbanh": "volkswagen-passat"
+  },
+  "volvo-xc40": {
+   "vcar": "volvo-xc40-168",
+   "bonbanh": "volvo-xc40",
+   "year": 2021
+  },
+  "volvo-xc60": {
+   "vcar": "volvo-xc60-169",
+   "bonbanh": "volvo-xc60",
+   "year": 2025
+  },
+  "volvo-xc90": {
+   "vcar": "volvo-xc90-170",
+   "bonbanh": "volvo-xc90",
+   "year": 2026
+  },
+  "volvo-s90": {
+   "vcar": "volvo-s90-172",
+   "bonbanh": "volvo-s90",
+   "year": 2025
+  },
+  "volvo-v60-cross-country": {
+   "vcar": "volvo-v60-cross-country-201",
+   "bonbanh": "volvo-v60",
+   "include": "cross",
+   "year": 2021
+  },
+  "volvo-v90": {
+   "vcar": "volvo-v90-171",
+   "bonbanh": "volvo-v90"
+  },
+  "land-rover-range-rover": {
+   "vcar": "land-rover-range-rover-79",
+   "bonbanh": "landrover-range_rover",
+   "year": 2021
+  },
+  "land-rover-range-rover-sport": {
+   "vcar": "land-rover-range-rover-sport-80",
+   "bonbanh": "landrover-range_rover_sport",
+   "year": 2026
+  },
+  "land-rover-range-rover-velar": {
+   "vcar": "land-rover-range-rover-velar-77",
+   "bonbanh": "landrover-range_rover_velar",
+   "year": 2024
+  },
+  "land-rover-range-rover-evoque": {
+   "vcar": "land-rover-range-rover-evoque-78",
+   "bonbanh": "landrover-range_rover_evoque",
+   "year": 2026
+  },
+  "land-rover-discovery": {
+   "vcar": "land-rover-discovery-81",
+   "bonbanh": "landrover-discovery",
+   "year": 2021
+  },
+  "land-rover-discovery-sport": {
+   "vcar": "land-rover-discovery-sport-82",
+   "bonbanh": "landrover-discovery_sport",
+   "year": 2021
+  },
+  "land-rover-defender-130": {
+   "vcar": "land-rover-defender-83",
+   "bonbanh": "landrover-defender",
+   "include": "130",
+   "year": 2023
+  },
+  "mini-3-door": {
+   "vcar": "mini-3-door-116",
+   "year": 2025
+  },
+  "mini-5-door": {
+   "vcar": "mini-5-door-117",
+   "year": 2025
+  },
+  "mini-countryman": {
+   "vcar": "mini-countryman-120",
+   "bonbanh": "mini-countryman",
+   "year": 2025
+  },
+  "mini-aceman": {
+   "vcar": "mini-aceman-338",
+   "bonbanh": "mini-aceman",
+   "year": 2026
+  },
+  "subaru-crosstrek": {
+   "vcar": "subaru-crosstrek-282",
+   "bonbanh": "subaru-crosstrek",
+   "year": 2024
+  },
+  "subaru-forester": {
+   "vcar": "subaru-forester-139",
+   "bonbanh": "subaru-forester",
+   "year": 2025
+  },
+  "subaru-outback": {
+   "vcar": "subaru-outback-200",
+   "bonbanh": "subaru-outback",
+   "year": 2023
+  },
+  "subaru-brz": {
+   "vcar": "subaru-br-z-238",
+   "bonbanh": "subaru-brz",
+   "year": 2022
+  },
+  "subaru-wrx": {
+   "vcar": "subaru-wrx-249",
+   "bonbanh": "subaru-wrx",
+   "year": 2022
+  },
+  "skoda-slavia": {
+   "vcar": "skoda-slavia-307",
+   "bonbanh": "skoda-slavia",
+   "year": 2025
+  },
+  "skoda-kushaq": {
+   "vcar": "skoda-kushaq-303",
+   "bonbanh": "skoda-kushaq",
+   "year": 2025
+  },
+  "skoda-karoq": {
+   "vcar": "skoda-karoq-243",
+   "bonbanh": "skoda-karoq",
+   "year": 2025
+  },
+  "skoda-kodiaq": {
+   "vcar": "skoda-kodiaq-244",
+   "bonbanh": "skoda-kodiaq",
+   "year": 2025
+  },
+  "wuling-hongguang-mini-ev": {
+   "vcar": "wuling-hongguang-mini-ev-231",
+   "bonbanh": "wuling-hongguang-miniev"
+  },
+  "wuling-mini-ev-macaron": {
+   "vcar": "wuling-macaron-344",
+   "year": 2026
+  },
+  "wuling-bingo": {
+   "vcar": "wuling-bingo-285",
+   "bonbanh": "wuling-bingo",
+   "year": 2026
+  },
+  "geely-ex2": {
+   "vcar": "geely-ex2-324",
+   "bonbanh": "geely-ex2",
+   "year": 2026
+  },
+  "geely-ex5": {
+   "vcar": "geely-ex5-302",
+   "bonbanh": "geely-ex5",
+   "year": 2025
+  },
+  "geely-ex5-em-i": {
+   "vcar": "geely-ex5-em-i-325",
+   "year": 2026
+  },
+  "geely-coolray": {
+   "vcar": "geely-coolray-292",
+   "bonbanh": "geely-coolray",
+   "year": 2026
+  },
+  "geely-okavango": {
+   "vcar": "geely-okavango-331",
+   "bonbanh": "geely-okavango",
+   "year": 2026
+  },
+  "geely-monjaro": {
+   "vcar": "geely-monjaro-301",
+   "bonbanh": "geely-monjaro",
+   "year": 2025
+  },
+  "omoda-jaecoo-omoda-c5": {
+   "vcar": "omoda-c5-286",
+   "bonbanh": "omoda-c5",
+   "year": 2026
+  },
+  "omoda-jaecoo-jaecoo-j5": {
+   "vcar": "jaecoo-j5-342",
+   "bonbanh": "jaecoo-j5",
+   "year": 2026
+  },
+  "omoda-jaecoo-jaecoo-j7": {
+   "vcar": "jaecoo-j7-289",
+   "bonbanh": "jaecoo-j7",
+   "year": 2025
+  },
+  "lynk-co-01": {
+   "vcar": "lynk-co-01-271",
+   "bonbanh": "lynk_co-01",
+   "year": 2024
+  },
+  "lynk-co-02": {
+   "vcar": "lynk-co-02-340",
+   "bonbanh": "lynk_co-02",
+   "year": 2026
+  },
+  "lynk-co-03": {
+   "vcar": "lynk-co-03-341",
+   "bonbanh": "lynk_co-03",
+   "year": 2026
+  },
+  "lynk-co-03-plus": {
+   "vcar": "lynk-co-03-276",
+   "year": 2023
+  },
+  "lynk-co-05": {
+   "vcar": "lynk-co-05-272",
+   "bonbanh": "lynk_co-05",
+   "year": 2024
+  },
+  "lynk-co-06": {
+   "vcar": "lynk-co-06-270",
+   "bonbanh": "lynk_co-06",
+   "year": 2025
+  },
+  "lynk-co-08": {
+   "vcar": "lynk-co-08-311",
+   "bonbanh": "lynk_co-08",
+   "year": 2025
+  },
+  "lynk-co-09": {
+   "vcar": "lynk-co-09-257",
+   "bonbanh": "lynk_co-09",
+   "year": 2023
+  },
+  "lynk-co-900": {
+   "vcar": "lynk-co-900-332",
+   "bonbanh": "lynk_co-900",
+   "year": 2026
+  },
+  "jeep-wrangler": {
+   "vcar": "jeep-wrangler-64",
+   "bonbanh": "jeep-wrangler",
+   "year": 2026
+  },
+  "jeep-gladiator": {
+   "vcar": "jeep-gladiator-65",
+   "bonbanh": "jeep-gladiator",
+   "year": 2023
+  },
+  "jeep-grand-cherokee-l": {
+   "vcar": "jeep-grand-cherokee-l-232",
+   "year": 2022
+  },
+  "haval-h6": {
+   "vcar": "haval-h6-237",
+   "bonbanh": "haval-h6",
+   "year": 2023
+  },
+  "haval-jolion": {
+   "vcar": "haval-jolion-291",
+   "bonbanh": "haval-jolion",
+   "year": 2025
+  },
+  "gac-gs3-emzoom": {
+   "vcar": "gac-gs3-emzoom-337",
+   "bonbanh": "gac-gs3",
+   "year": 2026
+  },
+  "gac-gs8": {
+   "vcar": "gac-gs8-274",
+   "bonbanh": "gac-gs8",
+   "year": 2024
+  },
+  "gac-m6-pro": {
+   "vcar": "gac-m6-pro-284",
+   "bonbanh": "gac-m6",
+   "year": 2024
+  },
+  "gac-m8": {
+   "vcar": "gac-m8-273",
+   "bonbanh": "gac-m8",
+   "year": 2024
+  },
+  "gac-s7": {
+   "vcar": "gac-s7-358",
+   "year": 2026
+  },
+  "gac-gn8": {
+   "vcar": "gac-gn8-359",
+   "year": 2026
+  },
+  "jaguar-xe": {
+   "vcar": "jaguar-xe-57",
+   "bonbanh": "jaguar-xe"
+  },
+  "jaguar-xf": {
+   "vcar": "jaguar-xf-58",
+   "bonbanh": "jaguar-xf"
+  },
+  "jaguar-xj": {
+   "bonbanh": "jaguar-xj_series"
+  },
+  "jaguar-f-pace": {
+   "vcar": "jaguar-f-pace-60",
+   "bonbanh": "jaguar-f-pace"
+  },
+  "jaguar-e-pace": {
+   "vcar": "jaguar-e-pace-61",
+   "bonbanh": "jaguar-e-pace"
+  },
+  "jaguar-i-pace": {
+   "bonbanh": "jaguar-i-pace"
+  },
+  "jaguar-f-type": {
+   "vcar": "jaguar-f-type-62",
+   "bonbanh": "jaguar-f_type"
+  },
+  "bentley-bentayga": {
+   "vcar": "bentley-bentayga-22",
+   "bonbanh": "bentley-bentayga",
+   "year": 2021
+  },
+  "bentley-continental-gt": {
+   "vcar": "bentley-continental-20",
+   "bonbanh": "bentley-continental",
+   "year": 2023
+  },
+  "bentley-flying-spur": {
+   "vcar": "bentley-flying-spur-19",
+   "bonbanh": "bentley-flying_spur",
+   "year": 2021
+  },
+  "bentley-mulsanne": {
+   "bonbanh": "bentley-mulsanne"
+  },
+  "rolls-royce-phantom": {
+   "bonbanh": "rolls_royce-phantom"
+  },
+  "rolls-royce-ghost": {
+   "bonbanh": "rolls_royce-ghost"
+  },
+  "rolls-royce-cullinan": {
+   "bonbanh": "rolls_royce-cullinan"
+  },
+  "rolls-royce-wraith": {
+   "bonbanh": "rolls_royce-wraith"
+  },
+  "rolls-royce-dawn": {
+   "bonbanh": "rolls_royce-dawn"
+  },
+  "aston-martin-dbx": {
+   "vcar": "aston-martin-dbx-10",
+   "bonbanh": "aston_martin-dbx",
+   "year": 2022
+  },
+  "aston-martin-db11": {
+   "bonbanh": "aston_martin-db11"
+  },
+  "aston-martin-vantage": {
+   "bonbanh": "aston_martin-vantage"
+  },
+  "aston-martin-vanquish": {
+   "bonbanh": "aston_martin-vanquish"
+  },
+  "mclaren-650s": {
+   "bonbanh": "mclaren-650s"
+  },
+  "mclaren-570s": {
+   "bonbanh": "mclaren-570s"
+  },
+  "mclaren-720s": {
+   "bonbanh": "mclaren-720s"
+  },
+  "mclaren-gt": {
+   "bonbanh": "mclaren-gt"
+  },
+  "mclaren-artura": {
+   "bonbanh": "mclaren-artura"
+  },
+  "lotus-emira": {
+   "vcar": "lotus-emira-329",
+   "bonbanh": "lotus-emira",
+   "year": 2026
+  },
+  "lotus-eletre": {
+   "bonbanh": "lotus-eletre"
+  },
+  "lotus-emeya": {
+   "bonbanh": "lotus-emeya"
+  },
+  "audi-a1": {
+   "bonbanh": "audi-a1"
+  },
+  "audi-a3": {
+   "bonbanh": "audi-a3"
+  },
+  "audi-a8": {
+   "bonbanh": "audi-a8"
+  },
+  "audi-tt": {
+   "bonbanh": "audi-tt"
+  },
+  "bmw-1-series": {
+   "bonbanh": "bmw-1_series"
+  },
+  "mercedes-benz-cla": {
+   "bonbanh": "mercedes_benz-cla_class"
+  },
+  "mercedes-benz-glk": {
+   "bonbanh": "mercedes_benz-glk_class"
+  },
+  "volkswagen-beetle": {
+   "bonbanh": "volkswagen-beetle"
+  },
+  "volkswagen-scirocco": {
+   "bonbanh": "volkswagen-scirocco"
+  },
+  "honda-jazz": {
+   "bonbanh": "honda-jazz"
+  },
+  "nissan-x-trail": {
+   "bonbanh": "nissan-x_trail"
+  },
+  "mg-urban": {
+   "vcar": "mg-urban-357",
+   "year": 2026
+  },
+  "porsche-cayenne-ev": {
+   "vcar": "porsche-cayenne-ev-355",
+   "year": 2026
+  },
+  "volvo-es90": {
+   "vcar": "volvo-es90-352",
+   "year": 2026
+  },
+  "volvo-ex90": {
+   "vcar": "volvo-ex90-351",
+   "year": 2026
+  }
+ },
+ "ignored": [
+  "bestune-xiaoma-346",
+  "dongfeng-box-317",
+  "dongfeng-huge-316",
+  "dongfeng-mage-318",
+  "haima-7x-258",
+  "haima-7x-e-256",
+  "hongqi-e-hs9-214",
+  "hongqi-h9-213",
+  "icaur-v23-363",
+  "icaur-v27-364",
+  "kia-cerato-69",
+  "kia-optima-70",
+  "maserati-ghibli-93",
+  "maserati-grancabrio-folgore-313",
+  "maserati-granturismo-287",
+  "maserati-grecale-230",
+  "maserati-grecale-folgore-312",
+  "maserati-levante-92",
+  "maserati-quattroporte-94",
+  "ram-1500-137",
+  "tmt-nano-s05-361"
+ ]
+}
