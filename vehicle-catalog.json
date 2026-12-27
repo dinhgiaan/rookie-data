@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-27T11:45:39Z",
+ "updatedAt": "2026-12-27T11:46:05Z",
  "sources": [
   {
    "id": "baohatinh-vios",
@@ -5148,13 +5148,6 @@
          "sourceIds": [
           "vnexpress-vcar"
          ]
-        },
-        {
-         "label": "Hệ dẫn động",
-         "value": "Cầu trước",
-         "sourceIds": [
-          "vnexpress-vcar"
-         ]
         }
        ],
        "checks": [
@@ -5448,7 +5441,7 @@
       }
      ],
      "about": {
-      "text": "Corolla Altis là mẫu sedan 5 chỗ, V-Car xếp vào nhóm xe cỡ vừa hạng C, nhập khẩu. Động cơ: 2ZR-FBE hoặc 2ZR-FXE. Hộp số: CVT. Hệ dẫn động: Cầu trước. Xe đang bán mới tại Việt Nam.",
+      "text": "Corolla Altis là mẫu sedan 5 chỗ, V-Car xếp vào nhóm xe cỡ vừa hạng C, nhập khẩu. Động cơ: 2ZR-FBE hoặc 2ZR-FXE. Hộp số: CVT. Xe đang bán mới tại Việt Nam.",
       "sourceIds": [
        "vnexpress-vcar"
       ]
@@ -18428,7 +18421,7 @@
         {
          "label": "Xe cũ đời 2020",
          "kind": "market",
-         "minVND": 568000000,
+         "minVND": 565000000,
          "maxVND": 645000000,
          "asOf": "2026-12-27",
          "note": "Theo 20 tin rao trên Bonbanh.",
@@ -21486,7 +21479,7 @@
         },
         {
          "label": "Hộp số",
-         "value": "CVT hoặc Smartstream CVT",
+         "value": "Smartstream CVT hoặc CVT",
          "sourceIds": [
           "vnexpress-vcar"
          ]
@@ -21587,7 +21580,7 @@
       }
      ],
      "about": {
-      "text": "Sonet là mẫu crossover 5 chỗ, V-Car xếp vào nhóm xe nhỏ cỡ A+/B-, lắp ráp trong nước. Động cơ: Smartstream 1.5. Hộp số: CVT hoặc Smartstream CVT. Hệ dẫn động: FWD hoặc Cầu trước. Xe đang bán mới tại Việt Nam.",
+      "text": "Sonet là mẫu crossover 5 chỗ, V-Car xếp vào nhóm xe nhỏ cỡ A+/B-, lắp ráp trong nước. Động cơ: Smartstream 1.5. Hộp số: Smartstream CVT hoặc CVT. Hệ dẫn động: FWD hoặc Cầu trước. Xe đang bán mới tại Việt Nam.",
       "sourceIds": [
        "vnexpress-vcar"
       ]
@@ -21851,7 +21844,7 @@
         },
         {
          "label": "Công suất máy (mã lực/vòng tua)",
-         "value": "113/6.300 hoặc 158/5.500",
+         "value": "158/5.500 hoặc 113/6.300",
          "sourceIds": [
           "vnexpress-vcar"
          ]
@@ -23664,7 +23657,7 @@
         },
         {
          "label": "Mô-men xoắn máy (Nm/vòng tua)",
-         "value": "440/1.750-2.750 hoặc 265/1.500-4.500",
+         "value": "265/1.500-4.500 hoặc 440/1.750-2.750",
          "sourceIds": [
           "vnexpress-vcar"
          ]
@@ -25773,9 +25766,9 @@
          "label": "Xe cũ đời 2025",
          "kind": "market",
          "minVND": 715000000,
-         "maxVND": 765000000,
+         "maxVND": 759000000,
          "asOf": "2026-12-27",
-         "note": "Theo 19 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
+         "note": "Theo 18 tin rao trên Bonbanh. Năm này có hai đời xe, giá có thể lẫn cả hai.",
          "sourceIds": [
           "bonbanh"
          ]
@@ -25819,7 +25812,7 @@
         },
         {
          "label": "Hệ dẫn động",
-         "value": "FWD hoặc AWD",
+         "value": "AWD hoặc FWD",
          "sourceIds": [
           "vnexpress-vcar"
          ]
@@ -26140,7 +26133,7 @@
       }
      ],
      "about": {
-      "text": "CX-5 là mẫu crossover 5 chỗ, V-Car xếp vào nhóm xe cỡ vừa hạng C, lắp ráp trong nước và nhập khẩu. Động cơ: 2.5 Skyactiv-G hoặc 2.5 Skyactiv-G Mild-Hybrid hoặc 2.5 Skyactiv-G HEV. Hộp số: 6AT. Hệ dẫn động: FWD hoặc AWD. Xe đang bán mới tại Việt Nam.",
+      "text": "CX-5 là mẫu crossover 5 chỗ, V-Car xếp vào nhóm xe cỡ vừa hạng C, lắp ráp trong nước và nhập khẩu. Động cơ: 2.5 Skyactiv-G hoặc 2.5 Skyactiv-G Mild-Hybrid hoặc 2.5 Skyactiv-G HEV. Hộp số: 6AT. Hệ dẫn động: AWD hoặc FWD. Xe đang bán mới tại Việt Nam.",
       "sourceIds": [
        "vnexpress-vcar"
       ]
@@ -36490,7 +36483,7 @@
        "specs": [
         {
          "label": "Kiểu động cơ",
-         "value": "3I6 3.0L mild-hybrid hoặc I6 3.0L plug-in hybrid",
+         "value": "I6 3.0L plug-in hybrid hoặc 3I6 3.0L mild-hybrid",
          "sourceIds": [
           "vnexpress-vcar"
          ]
@@ -36752,7 +36745,7 @@
       }
      ],
      "about": {
-      "text": "S-Class là mẫu sedan 4 hoặc 5 chỗ, V-Car xếp vào nhóm xe sang cỡ lớn, nhập khẩu. Động cơ: 3I6 3.0L mild-hybrid hoặc I6 3.0L plug-in hybrid. Hộp số: Tự động 9 cấp 9G-TRONIC. Hệ dẫn động: AWD. Xe đang bán mới tại Việt Nam.",
+      "text": "S-Class là mẫu sedan 4 hoặc 5 chỗ, V-Car xếp vào nhóm xe sang cỡ lớn, nhập khẩu. Động cơ: I6 3.0L plug-in hybrid hoặc 3I6 3.0L mild-hybrid. Hộp số: Tự động 9 cấp 9G-TRONIC. Hệ dẫn động: AWD. Xe đang bán mới tại Việt Nam.",
       "sourceIds": [
        "vnexpress-vcar"
       ]
@@ -44484,7 +44477,7 @@
         },
         {
          "label": "Mô-men xoắn máy (Nm/vòng tua)",
-         "value": "380/2050 - 4500 hoặc 420/1900-4500 hoặc 380/2150 - 4500 hoặc 420/1900 - 4500",
+         "value": "380/2050 - 4500 hoặc 380/2150 - 4500 hoặc 420/1900-4500 hoặc 420/1900 - 4500",
          "sourceIds": [
           "vnexpress-vcar"
          ]
@@ -65327,7 +65320,7 @@
        "specs": [
         {
          "label": "Kiểu động cơ",
-         "value": "1.5 Turbo hoặc 1.5 TGDI hoặc Điện",
+         "value": "1.5 Turbo hoặc Điện hoặc 1.5 TGDI",
          "sourceIds": [
           "vnexpress-vcar"
          ]
@@ -65368,8 +65361,8 @@
          ]
         },
         {
-         "label": "Hệ dẫn động",
-         "value": "FWD",
+         "label": "Hộp số",
+         "value": "CVT hoặc DHT",
          "sourceIds": [
           "vnexpress-vcar"
          ]
@@ -65392,7 +65385,7 @@
       }
      ],
      "about": {
-      "text": "Jaecoo J5 là mẫu crossover 5 chỗ, V-Car xếp vào nhóm xe nhỏ hạng B, lắp ráp trong nước. Động cơ: 1.5 Turbo hoặc 1.5 TGDI hoặc Điện. Hệ dẫn động: FWD. Xe đang bán mới tại Việt Nam.",
+      "text": "Jaecoo J5 là mẫu crossover 5 chỗ, V-Car xếp vào nhóm xe nhỏ hạng B, lắp ráp trong nước. Động cơ: 1.5 Turbo hoặc Điện hoặc 1.5 TGDI. Hộp số: CVT hoặc DHT. Xe đang bán mới tại Việt Nam.",
       "sourceIds": [
        "vnexpress-vcar"
       ]
