@@ -16,6 +16,7 @@ RESOURCES = Path(__file__).resolve().parent.parent / "Rookie" / "Resources"
 CATALOG = RESOURCES / "vehicle-catalog.json"
 IMAGES = RESOURCES / "VehicleImages"
 
+CHECK_TOPICS = {"info", "colors", "specs", "image"}
 PRICE_KINDS = {"listed", "market"}
 # Giá ngoài khoảng này gần như chắc chắn là đọc nhầm.
 MIN_PRICE = 50_000_000
@@ -35,15 +36,16 @@ HEX = re.compile(r"#[0-9A-F]{6}")
 FIELDS = {
     "catalog": ({"schemaVersion", "updatedAt", "sources", "brands"}, set()),
     "source": ({"id", "name", "url", "kind", "checkedAt"}, set()),
-    "brand": ({"id", "name", "sourceIds", "models"}, {"country", "officialURL", "foundedYear", "headquarters", "about", "nicknames"}),
+    "brand": ({"id", "name", "sourceIds", "models"}, {"country", "officialURL", "foundedYear", "headquarters", "about", "nicknames", "checks"}),
     "model": ({"id", "name", "aliases", "sourceIds", "generations"},
-              {"bodyType", "officialURL", "image", "about", "prices", "nicknames"}),
+              {"bodyType", "officialURL", "image", "about", "prices", "nicknames", "checks"}),
     "generation": ({"id", "name", "powertrains", "sourceIds", "colors"},
-                   {"code", "yearFrom", "yearTo", "note", "image", "specs", "prices", "nicknames"}),
+                   {"code", "yearFrom", "yearTo", "note", "image", "specs", "prices", "nicknames", "checks"}),
     "color": ({"name", "hexIsApproximate", "sourceIds"}, {"code", "hex"}),
     "image": ({"file", "author", "license", "sourceURL", "transparent"}, {"licenseURL"}),
     "spec": ({"label", "value", "sourceIds"}, set()),
     "text": ({"text", "sourceIds"}, set()),
+    "check": ({"topic", "checkedAt", "staleAfterDays"}, set()),
     "price": ({"label", "kind", "minVND", "maxVND", "asOf", "sourceIds"}, {"note"}),
 }
 
@@ -116,12 +118,19 @@ class Checker:
         self.expect("hex" not in color or HEX.fullmatch(color["hex"]), where, f"hex sai: {color.get('hex')}")
 
     def described(self, item, where):
-        """Phần chung của hãng, dòng, đời: mô tả, tên gọi khác, giá."""
+        """Phần chung của hãng, dòng, đời: mô tả, tên gọi khác, giá, ngày kiểm tra."""
         for entry in [*item.get("nicknames", []), *([item["about"]] if "about" in item else [])]:
             self.fields("text", entry, where)
             self.references(entry["sourceIds"], where)
         labels = [(price["kind"], price["label"]) for price in item.get("prices", [])]
         self.expect(len(labels) == len(set(labels)), where, "giá bị trùng nhãn")
+        checks = item.get("checks", [])
+        self.expect(len(checks) == len({check["topic"] for check in checks}), where, "ngày kiểm tra bị trùng loại")
+        for check in checks:
+            self.fields("check", check, where)
+            self.expect(check["topic"] in CHECK_TOPICS, where, f"loại kiểm tra lạ: {check['topic']}")
+            self.expect(is_date(check["checkedAt"]), where, f"ngày sai: {check['checkedAt']}")
+            self.expect(check["staleAfterDays"] > 0, where, "hạn kiểm tra phải lớn hơn 0")
         for price in item.get("prices", []):
             self.price(price, f"{where} giá {price['label']}")
 

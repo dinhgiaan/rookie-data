@@ -49,11 +49,14 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add vehicle-catalog.json manifest.json data/pages.json
+          git add vehicle-catalog.json manifest.json data/pages.json CAN-KIEM-TRA.md
           git commit -m "Cập nhật dữ liệu $(TZ=Asia/Ho_Chi_Minh date +%d/%m/%Y)"
           # Có thể có người vừa đẩy file khác lên trong lúc quét.
           git pull --rebase origin main
           git push
+
+      - name: Tóm tắt mục đã cũ
+        run: sed '/^## Xe đang bán/,$d' CAN-KIEM-TRA.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Báo đỏ khi một nguồn hỏng
         if: steps.update.outputs.code == '2'

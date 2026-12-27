@@ -1,6 +1,6 @@
 import sys
 import unittest
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from unittest import mock
 
@@ -8,6 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 import bonbanh  # noqa: E402
 import fetch  # noqa: E402
+import freshness  # noqa: E402
 import update  # noqa: E402
 import vcar  # noqa: E402
 
@@ -116,6 +117,46 @@ class FetcherTests(unittest.TestCase):
         self.assertEqual(set(bodies), {None})
         self.assertTrue(fetcher.is_down)
         self.assertEqual(urlopen.call_count, fetch.MAX_FAILURES_IN_A_ROW * fetch.ATTEMPTS)
+
+
+class FreshnessTests(unittest.TestCase):
+    def catalog(self):
+        car = {**model(2024, 2018), "sourceIds": ["hang"]}
+        car["generations"][0]["colors"] = [{"name": "Đỏ", "hexIsApproximate": True, "sourceIds": ["hang"]}]
+        return {"sources": [{"id": "hang", "checkedAt": "2026-01-01"}],
+                "brands": [{"id": "mazda", "name": "Mazda", "sourceIds": ["hang"], "models": [car]}]}
+
+    def test_new_data_takes_the_source_date_and_later_runs_keep_it(self):
+        catalog = self.catalog()
+        freshness.refresh_checks(catalog, TODAY)
+        catalog["sources"][0]["checkedAt"] = TODAY
+        freshness.refresh_checks(catalog, TODAY)
+        newest, older = catalog["brands"][0]["models"][0]["generations"]
+        self.assertEqual(newest["checks"], [{"topic": "colors", "checkedAt": "2026-01-01", "staleAfterDays": 90}])
+        self.assertNotIn("checks", older)
+
+    def test_unread_page_keeps_the_old_specs_date(self):
+        car = model(2026)
+        page = vcar_page()
+        update.apply_vcar(car, {"year": 2026}, vcar.parse(page), "2026-12-01")
+        update.apply_vcar(car, {"year": 2026}, vcar.parse(page.replace("thongsokythuat", "")), TODAY)
+        self.assertEqual(freshness.checked_day(car["generations"][0], "specs"), "2026-12-01")
+
+    def test_report_lists_only_overdue_items(self):
+        catalog = self.catalog()
+        freshness.refresh_checks(catalog, TODAY)
+        self.assertEqual(freshness.report(catalog, {}, date(2026, 4, 1))[1], 0)
+        text, overdue = freshness.report(catalog, {}, date(2026, 4, 2))
+        # Màu và thông tin của dòng còn bán quá 90 ngày, hãng thì hạn một năm.
+        self.assertEqual(overdue, 2)
+        self.assertIn("| Màu | Mazda CX-5, 2024 | `mazda-cx-5-2024` | 01/01/2026 | 1 ngày |", text)
+
+    def test_old_prices_are_overdue_by_kind(self):
+        catalog = self.catalog()
+        catalog["brands"][0]["models"][0]["prices"] = [
+            {"kind": "listed", "label": "a", "asOf": "2026-01-01"}, {"kind": "market", "label": "b", "asOf": "2026-01-01"}]
+        self.assertEqual(freshness.report(catalog, {}, date(2026, 1, 5))[1], 1)
+        self.assertEqual(freshness.report(catalog, {}, date(2026, 1, 16))[1], 2)
 
 
 class MarketTests(unittest.TestCase):

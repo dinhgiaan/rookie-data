@@ -23,6 +23,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import bonbanh
+import freshness
 import vcar
 from fetch import Fetcher
 
@@ -157,6 +158,7 @@ def apply_vcar(model, page, info, today, generation_id=None):
         set_prices(current, listed + market)
     if info["specs"]:
         current["specs"] = [{"label": label, "value": value, "sourceIds": [VCAR]} for label, value in info["specs"]]
+        freshness.mark(current, "specs", today, freshness.DAYS_SPECS)
     if not current["powertrains"]:
         current["powertrains"] = powertrains(info)
     if info["versions"]:
@@ -335,6 +337,7 @@ def refresh_sources(catalog, checked, today):
 
 
 def write(catalog, pages, now):
+    freshness.refresh_checks(catalog, now.date().isoformat())
     catalog["updatedAt"] = now.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     data = (json.dumps(catalog, ensure_ascii=False, indent=1) + "\n").encode()
     CATALOG.write_bytes(data)
@@ -357,6 +360,7 @@ def main():
 
     if options.manifest_only:
         write(catalog, pages, now)
+        freshness.write_report(catalog, now.date())
         return 0
     checked = set()
     fetchers = {VCAR: Fetcher(delay=0.4), BONBANH: Fetcher(delay=0.6)}
@@ -374,6 +378,7 @@ def main():
     refresh_sources(catalog, checked, today)
     drop_stale_market_prices(catalog, now)
     write(catalog, pages, now)
+    freshness.write_report(catalog, now.date())
     return 0 if len(checked) == len(results) else 2
 
 
