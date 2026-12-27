@@ -2,10 +2,12 @@ import sys
 import unittest
 from datetime import datetime
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 import bonbanh  # noqa: E402
+import fetch  # noqa: E402
 import update  # noqa: E402
 import vcar  # noqa: E402
 
@@ -103,6 +105,17 @@ class ApplyTests(unittest.TestCase):
     def test_electric_and_hybrid_versions_are_detected(self):
         options = option(1, "Pin lớn", pin=1) + option(1, "2.5 HEV Premium") + option(1, "2.0 AT")
         self.assertEqual(update.powertrains(vcar.parse(vcar_page(options=options))), ["ev", "hybrid", "ice"])
+
+
+class FetcherTests(unittest.TestCase):
+    def test_stops_asking_a_site_that_is_down(self):
+        fetcher = fetch.Fetcher(delay=0)
+        with mock.patch.object(fetch, "RETRY_WAIT", 0), \
+                mock.patch("urllib.request.urlopen", side_effect=OSError("timed out")) as urlopen:
+            bodies = [fetcher.get("https://example.com") for _ in range(fetch.MAX_FAILURES_IN_A_ROW + 5)]
+        self.assertEqual(set(bodies), {None})
+        self.assertTrue(fetcher.is_down)
+        self.assertEqual(urlopen.call_count, fetch.MAX_FAILURES_IN_A_ROW * fetch.ATTEMPTS)
 
 
 class MarketTests(unittest.TestCase):

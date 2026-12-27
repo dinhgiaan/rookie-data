@@ -359,10 +359,13 @@ def main():
         write(catalog, pages, now)
         return 0
     checked = set()
-    results = {VCAR: update_vcar(catalog, pages, Fetcher(delay=0.4), today),
-               BONBANH: update_market(catalog, pages, Fetcher(delay=0.6), now, options.all_years)}
+    fetchers = {VCAR: Fetcher(delay=0.4), BONBANH: Fetcher(delay=0.6)}
+    results = {VCAR: update_vcar(catalog, pages, fetchers[VCAR], today),
+               BONBANH: update_market(catalog, pages, fetchers[BONBANH], now, options.all_years)}
     for source, (good, total) in results.items():
         print(f"{source}: đọc được {good}/{total} trang")
+        if fetchers[source].is_down:
+            print(f"{source}: không trả lời nhiều lần liền nên dừng sớm, lỗi cuối: {fetchers[source].last_error}")
         if good >= total * (1 - MAX_FAILURE_RATE):
             checked.add(source)
     if not checked:

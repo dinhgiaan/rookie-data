@@ -10,7 +10,13 @@ Dữ liệu xe cho app [Rookie](https://github.com/dinhgiaan/rookie): hãng, dò
 | `vehicle-catalog.json` | Toàn bộ dữ liệu. Mỗi mục ghi nguồn trong `sourceIds` |
 | `images/` | Ảnh xe nền trong suốt. Tác giả và giấy phép nằm cạnh tên ảnh trong dữ liệu |
 
-App tải bằng token GitHub chỉ có quyền đọc repo này. Không lưu token vào repo.
+Repo này công khai. Không commit khóa, token, thông tin gara, khách hàng hay người bán.
+
+## Giấy phép ảnh
+
+Ảnh lấy từ Wikimedia Commons, đã tách nền, cắt gọn và che biển số. Mỗi ảnh giữ giấy phép gốc, phần lớn là CC BY-SA. Tác giả, giấy phép và trang gốc nằm ở mục `image` trong `vehicle-catalog.json`. Dùng lại ảnh thì phải ghi các thông tin đó.
+
+Tên và logo hãng xe thuộc về chủ sở hữu. Repo này không liên quan tới các hãng.
 
 ## Cập nhật hằng ngày
 
