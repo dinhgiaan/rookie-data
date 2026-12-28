@@ -1,18 +1,18 @@
 # Dữ liệu cần kiểm tra lại
 
-File này do `scripts/freshness.py` tự viết, đừng sửa tay. Tính tới ngày 27/12/2026.
+File này do `scripts/freshness.py` tự viết, đừng sửa tay. Tính tới ngày 28/12/2026.
 
-**0 mục quá hạn** trong 2040 mục có dữ liệu.
+**0 mục quá hạn** trong 2066 mục có dữ liệu.
 
 | Loại | Ai cập nhật | Số mục | Cũ nhất | Quá hạn | Tới hạn trong 30 ngày |
 |---|---|---|---|---|---|
-| Giá niêm yết | Tự động | 238 | 27/12/2026 | 0 |  |
+| Giá niêm yết | Tự động | 238 | 28/12/2026 | 0 |  |
 | Giá xe cũ | Tự động | 338 | 27/12/2026 | 0 |  |
 | Thông số | Tự động | 277 | 27/12/2026 | 0 |  |
 | Màu | Sửa tay | 146 | 27/12/2026 | 0 | 0 |
 | Đời xe, năm bán, tiểu sử, tên gọi khác | Sửa tay | 352 | 27/12/2026 | 0 | 0 |
 | Ảnh | Sửa tay | 635 | 27/12/2026 | 0 | 0 |
-| Nguồn của phụ kiện | Sửa tay | 54 | 27/12/2026 | 0 | 0 |
+| Nguồn của phụ kiện | Sửa tay | 80 | 27/12/2026 | 0 | 0 |
 
 ## Quá hạn
 
